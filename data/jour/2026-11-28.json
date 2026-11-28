@@ -1,0 +1,177 @@
+{
+ "date": "2026-11-28",
+ "made": "2026-11-28T11:42+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://www.louis-sack.com/artists/49-sung-pil-chae/overview/",
+   "url": "https://www.louis-sack.com/artists/49-sung-pil-chae/overview/",
+   "desc": "Galerie Louis & Sack",
+   "name": "Sung-Pil Chae",
+   "born": null,
+   "bornWord": null,
+   "ba": false,
+   "srcName": "Galerie Louis & Sack",
+   "note": "Galerie Louis & Sack",
+   "extract": "Sung-Pil Chae has a degree in oriental painting from Seoul National University, and holds a PHD in visual arts from the University Panthéon-Sorbonne in Paris. As a child, he learnt calligraphy and painting from his grandfather, becoming familiar with the concept of gesture and matter.\n\"The sky gives, the earth receives, man accomplishes\", according to the principles of Taoism, Sung-Pil uses and is inspired by nature to create his works. At the centre of his thinking and research is \"the earth\".\nHe travels the world collecting samples of earth and natural pigments, which he mixes and transforms. On canvas laid on the ground, he applies his colours in large strokes using brushes that he has made himself. Then he drips water onto the canvas, tilting it to create trickles, movement and energy. His art is at once figurative and abstract, metaphorical and literal: Sung-Pil paints \"the earth\", the light bouncing off the canvas thanks to the many silver reflections of the pearl, silver or gold powder used as a base for his compositions.\nIn his works, he gives his own interpretation of nature, often based on memories or sensations. Sung-Pil Chae works on the original forms of our universe. He takes us into his earthy, poetic landscapes that seem untouched by any intrusion ; the bubbling of a waterfall, the powerful breath in the trees, a motionless lunar earth - he invites us to discover a powerful, even cosmic vision of the universe.",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "Sung-Pil Chae",
+     "year": null,
+     "img": "https://static-assets.artlogic.net/w_800,h_800,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0730/usr/images/artists/group_images_override/items/ed/edb85796ba314b03a274d85818747ee0/162-x-130-cm.jpg",
+     "full": "https://static-assets.artlogic.net/w_800,h_800,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0730/usr/images/artists/group_images_override/items/ed/edb85796ba314b03a274d85818747ee0/162-x-130-cm.jpg",
+     "page": "https://www.louis-sack.com/artists/49-sung-pil-chae/overview/"
+    },
+    {
+     "title": "",
+     "cap": "Terre anomyme",
+     "year": null,
+     "img": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0730/usr/images/artworks/main_image/items/cc/ccb72b7d84fe453ebf54d3b97a677a24/1.-terre-anonyme-251101-.-116x89cm.-pigment-naturel-sur-toile.-2025.jpg",
+     "full": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0730/usr/images/artworks/main_image/items/cc/ccb72b7d84fe453ebf54d3b97a677a24/1.-terre-anonyme-251101-.-116x89cm.-pigment-naturel-sur-toile.-2025.jpg",
+     "page": "https://www.louis-sack.com/artists/49-sung-pil-chae/overview/"
+    },
+    {
+     "title": "",
+     "cap": "Portrait d'eau",
+     "year": null,
+     "img": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0730/usr/images/artworks/main_image/items/3e/3ef716a39f084502812dd2b8f2a2df36/29976_bis-bd.jpg",
+     "full": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0730/usr/images/artworks/main_image/items/3e/3ef716a39f084502812dd2b8f2a2df36/29976_bis-bd.jpg",
+     "page": "https://www.louis-sack.com/artists/49-sung-pil-chae/overview/"
+    },
+    {
+     "title": "",
+     "cap": "Rêve de Terre",
+     "year": null,
+     "img": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0730/usr/images/artworks/main_image/items/05/05cdbc00fceb4d36aa63be8a588e4d04/130-x-162-cm.jpg",
+     "full": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0730/usr/images/artworks/main_image/items/05/05cdbc00fceb4d36aa63be8a588e4d04/130-x-162-cm.jpg",
+     "page": "https://www.louis-sack.com/artists/49-sung-pil-chae/overview/"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://static-assets.artlogic.net/w_800,h_800,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0730/usr/images/artists/group_images_override/items/ed/edb85796ba314b03a274d85818747ee0/162-x-130-cm.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q23913508",
+   "id": "en:Liao Chi-chun",
+   "name": "Liao Chi-chun",
+   "desc": "Taiwanese painter and sculptor",
+   "birth": 1902,
+   "death": 1976,
+   "extract": "Liao Chi-chun (1902–1976) was a Taiwanese painter and sculptor.",
+   "url": "https://en.wikipedia.org/wiki/Liao_Chi-chun",
+   "lang": "en",
+   "artsy": "liao-chi-chun-liao-ji-chun",
+   "works": [
+    {
+     "title": "Mountain-draft",
+     "year": null,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountain-draft%20%E9%AB%98%E5%B1%B1%E4%BB%B0%E6%AD%A2%EF%BC%88%E5%88%9D%E7%A8%BF%EF%BC%89.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountain-draft%20%E9%AB%98%E5%B1%B1%E4%BB%B0%E6%AD%A2%EF%BC%88%E5%88%9D%E7%A8%BF%EF%BC%89.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Mountain-draft_%E9%AB%98%E5%B1%B1%E4%BB%B0%E6%AD%A2%EF%BC%88%E5%88%9D%E7%A8%BF%EF%BC%89.jpg",
+     "file": "mountain-draft 高山仰止（初稿）.jpg"
+    },
+    {
+     "title": "有香蕉樹的院子",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%E6%9C%89%E9%A6%99%E8%95%89%E6%A8%B9%E7%9A%84%E9%99%A2%E5%AD%90.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/%E6%9C%89%E9%A6%99%E8%95%89%E6%A8%B9%E7%9A%84%E9%99%A2%E5%AD%90.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%89%E9%A6%99%E8%95%89%E6%A8%B9%E7%9A%84%E9%99%A2%E5%AD%90.jpg",
+     "file": "有香蕉樹的院子.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountain-draft%20%E9%AB%98%E5%B1%B1%E4%BB%B0%E6%AD%A2%EF%BC%88%E5%88%9D%E7%A8%BF%EF%BC%89.jpg?width=520"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q3087098",
+   "id": "fr:Frederick Christian Lewis",
+   "name": "Frederick Christian Lewis",
+   "desc": "",
+   "birth": 1779,
+   "death": 1856,
+   "extract": "Frederick Christian Lewis (né à Londres le 14 mars 1779 ; mort dans la même ville le 18 décembre 1856) est un graveur et un peintre paysagiste anglais. Il est le père du peintre orientaliste John Frederick Lewis.",
+   "url": "https://fr.wikipedia.org/wiki/Frederick_Christian_Lewis",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "The Bridge and Goats",
+     "year": null,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20and%20Frederick%20Christian%20Lewis%20I%2C%20The%20Bridge%20and%20Goats%2C%20published%201812%2C%20NGA%2010667.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20and%20Frederick%20Christian%20Lewis%20I%2C%20The%20Bridge%20and%20Goats%2C%20published%201812%2C%20NGA%2010667.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_and_Frederick_Christian_Lewis_I%2C_The_Bridge_and_Goats%2C_published_1812%2C_NGA_10667.jpg",
+     "file": "joseph mallord william turner and frederick christian lewis i, the bridge and goats, published 1812, nga 10667.jpg"
+    },
+    {
+     "title": "New Weir on the Wye",
+     "year": 1825,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Christian%20Lewis%20-%20New%20Weir%20on%20the%20Wye%20-%20B1977.14.8307%20-%20Yale%20Center%20for%20British%20Art.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Christian%20Lewis%20-%20New%20Weir%20on%20the%20Wye%20-%20B1977.14.8307%20-%20Yale%20Center%20for%20British%20Art.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Frederick_Christian_Lewis_-_New_Weir_on_the_Wye_-_B1977.14.8307_-_Yale_Center_for_British_Art.jpg",
+     "file": "frederick christian lewis - new weir on the wye - b1977.14.8307 - yale center for british art.jpg"
+    },
+    {
+     "title": "Lord Granville Charles Henry Somerset",
+     "year": 1820,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Lord%20Granville%20Charles%20Henry%20Somerset%20%284674593%29.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Lord%20Granville%20Charles%20Henry%20Somerset%20%284674593%29.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lord_Granville_Charles_Henry_Somerset_%284674593%29.jpg",
+     "file": "portrait of lord granville charles henry somerset (4674593).jpg"
+    },
+    {
+     "title": "New Weir on the Wye",
+     "year": 1825,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Christian%20Lewis%20-%20New%20Weir%20on%20the%20Wye%20-%20B1977.14.8305%20-%20Yale%20Center%20for%20British%20Art.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Christian%20Lewis%20-%20New%20Weir%20on%20the%20Wye%20-%20B1977.14.8305%20-%20Yale%20Center%20for%20British%20Art.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Frederick_Christian_Lewis_-_New_Weir_on_the_Wye_-_B1977.14.8305_-_Yale_Center_for_British_Art.jpg",
+     "file": "frederick christian lewis - new weir on the wye - b1977.14.8305 - yale center for british art.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20and%20Frederick%20Christian%20Lewis%20I%2C%20The%20Bridge%20and%20Goats%2C%20published%201812%2C%20NGA%2010667.jpg?width=520"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "fr:Capitaine de Köpenick",
+   "name": "Capitaine de Köpenick",
+   "desc": "imposteur allemand",
+   "extract": "Le capitaine de Köpenick (en allemand : der Hauptmann von Köpenick) [ˈhaʊptman fɔn ˈkøːpənɪk], de son vrai nom Friedrich Wilhelm Voigt (né le 13 février 1849 à Tilsit et mort le 3 janvier 1922 à Luxembourg), est un imposteur allemand.",
+   "url": "https://fr.wikipedia.org/wiki/Capitaine_de_K%C3%B6penick",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Friedrich_Wilhelm_Voight.jpg/960px-Friedrich_Wilhelm_Voight.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "Wilhelm Voigt|Wilhelm Voigt"
+  },
+  {
+   "type": "story",
+   "id": "fr:Vesna Vulović",
+   "name": "Vesna Vulović",
+   "desc": "hôtesse de l'air yougoslave",
+   "extract": "Vesna Vulović (en serbe en écriture cyrillique : Весна Вуловић), née le 3 janvier 1950 à Belgrade (Yougoslavie) et morte le 23 décembre 2016 à Belgrade (Serbie), est une hôtesse de l'air yougoslave qui a été l'unique survivante après l'explosion du vol JAT 367 en 1972.\nElle est, d'après le Livre Guinness des records, la détentrice du record du monde de la plus haute chute libre sans parachute à laquelle un être humain ait survécu (10 160 mètres).",
+   "url": "https://fr.wikipedia.org/wiki/Vesna_Vulovi%C4%87",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vesna_Vulovic.webp/960px-Vesna_Vulovic.webp?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "Vesna Vulović|Vesna Vulović"
+  },
+  {
+   "type": "story",
+   "id": "fr:Grande inondation de mélasse de Boston",
+   "name": "Grande inondation de mélasse de Boston",
+   "desc": "accident à Boston en 1919",
+   "extract": "La grande inondation de mélasse de Boston (en anglais : Boston Molasses Disaster, Great Molasses Flood ou The Great Boston Molasses Tragedy) est une catastrophe industrielle qui eut lieu le 15 janvier 1919 dans le North End de Boston (Massachusetts, États-Unis).\nUne grande citerne pleine de mélasse se rompit, causant un raz-de-marée de mélasse avançant à une vitesse estimée à 56 km/h, tuant 21 personnes et en blessant 150.",
+   "url": "https://fr.wikipedia.org/wiki/Grande_inondation_de_m%C3%A9lasse_de_Boston",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/BostonMolassesDisaster.jpg/960px-BostonMolassesDisaster.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "Inondation de mélasse de Boston|Great Molasses Flood"
+  }
+ ]
+}
