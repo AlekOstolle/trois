@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-05",
+ "made": "2026-12-05T11:59+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://beauxartsparis.fr/fr/Oeuvre/carmilla-delmas-castanet-prix-des-fondations-2026",
+   "url": "https://beauxartsparis.fr/fr/Oeuvre/carmilla-delmas-castanet-prix-des-fondations-2026",
+   "desc": "Bourse de dessin Hélène Diamond, Prix des Fondations 2026",
+   "name": "Carmilla Delmas-Castanet",
+   "born": null,
+   "bornWord": null,
+   "ba": true,
+   "srcName": "Beaux-Arts de Paris",
+   "note": "Bourse de dessin Hélène Diamond, Prix des Fondations 2026",
+   "extract": "Le dessin est ma manière de comprendre le monde, de prêter attention à ce qui m’entoure et de m’en approprier les formes. Je réalise surtout des dessins d’observation et des croquis préparatoires pour mes tableaux. Autour de moi, des formes me perturbent, et je cherche à les assimiler, à canaliser ce que je ressens, mes impulsions. Je peux réutiliser ces esquisses pour les compositions et éléments de mes peintures. J’aime dessiner les statues, les postures et les structures du corps.\nDans les musées, j’observe les squelettes, les muscles, l’anatomie, et je cherche à comprendre comment les corps s’organisent dans l’espace. Ma pratique a aussi été nourrie par le dessin de modèle vivant et de morphologie.\nDans la rue ou dans le métro, je capture par le dessin les gens autour de moi. Chaque dessin est une façon d’explorer ces connexions, cette présence du corps vivant.",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "Sans titre, technique : Graphite ; Dimensions : 20,3 x 26,5 cm 2026",
+     "year": null,
+     "img": "https://beauxartsparis.fr/sites/default/files/2026-06/camilla-delmas.jpg",
+     "full": "https://beauxartsparis.fr/sites/default/files/2026-06/camilla-delmas.jpg",
+     "page": "https://beauxartsparis.fr/fr/Oeuvre/carmilla-delmas-castanet-prix-des-fondations-2026"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://beauxartsparis.fr/sites/default/files/2026-06/camilla-delmas.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q7349905",
+   "id": "fr:Robert Sobel",
+   "name": "Robert Sobel",
+   "desc": "historien américain",
+   "birth": 1931,
+   "death": 1999,
+   "extract": "Robert Sobel, né le 19 février 1931 et mort le 2 juin 1999, est un écrivain, économiste et professeur d'histoire américain, qui a écrit de nombreux livres sur la Bourse et les entreprises.",
+   "url": "https://fr.wikipedia.org/wiki/Robert_Sobel",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Noun-ink-103763",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Noun-ink-103763.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Noun-ink-103763.png?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Noun-ink-103763.png",
+     "file": "noun-ink-103763.png"
+    },
+    {
+     "title": "Concorde on Bristol",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/0/06/Concorde_on_Bristol.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Concorde%20on%20Bristol.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Concorde_on_Bristol.jpg",
+     "file": "concorde on bristol.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Noun-ink-103763.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q7349265",
+   "id": "en:Robert Richard Scanlan",
+   "name": "Robert Richard Scanlan",
+   "desc": "Irish artist",
+   "birth": 1801,
+   "death": 1876,
+   "extract": "Robert Richard Scanlan (1801–1876), sometimes known as R. R. Scanlan, was an Irish painter and portraitist who worked in oil and watercolour.",
+   "url": "https://en.wikipedia.org/wiki/Robert_Richard_Scanlan",
+   "lang": "en",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Sir Robert Peel, 2e baronnet",
+     "year": 1844,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Peel%20by%20RR%20Scanlan.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Peel%20by%20RR%20Scanlan.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Robert_Peel_by_RR_Scanlan.jpg",
+     "file": "robert peel by rr scanlan.jpg"
+    },
+    {
+     "title": "Robert Richard Scanlan02",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Robert_Richard_Scanlan02.jpg/960px-Robert_Richard_Scanlan02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/Robert%20Richard%20Scanlan02.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Robert_Richard_Scanlan02.jpg",
+     "file": "robert richard scanlan02.jpg"
+    },
+    {
+     "title": "Robert Richard Scanlan01",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Robert_Richard_Scanlan01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/Robert%20Richard%20Scanlan01.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Robert_Richard_Scanlan01.jpg",
+     "file": "robert richard scanlan01.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Peel%20by%20RR%20Scanlan.jpg?width=520"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "fr:Gregor MacGregor",
+   "name": "Gregor MacGregor",
+   "desc": "soldat, mercenaire, aventurier et escroc britannique",
+   "extract": "Gregor MacGregor, né le 24 décembre 1786 dans le Stirlingshire et mort le 4 décembre 1845 à Caracas, est un soldat, mercenaire, aventurier et escroc écossais.\nMacGregor rejoint l'armée britannique en 1803 et il est affecté au 57e régiment d'infanterie. Le régiment est envoyé au Portugal en 1809 et MacGregor quitte l'armée en 1810. En 1812, il part pour l'Amérique du Sud où il devient mercenaire. Il combat pour les révolutionnaires du Venezuela et de Nouvelle-Grenade. En 1817, il tente d'envahir la Floride orientale espagnole et fonde une république sur l'île d'Amelia. Entre 1818 et 1819, il participe une nouvelle fois à l'indépendance de la Nouvelle-Grenade sur le théâtre panaméen.\nEn 1820, il achète des terres au roi de la côte des Mosquitos. Pendant presque trois ans, il vend des titres et promet une nouvelle vie à des investisseurs britanniques sur un État inexistant appelé le Poyaïs, qu'il dirigerait en tant que cacique. La fraude est découverte en 1823 et il part en France où il pratique la même escroquerie. Il est jugé à deux reprises en 1826 mais il finit par être acquitté grâce à la défense de son avocat. Après son retour en Grande-Bretagne, il continue ses activités pendant quelques années avant de partir pour le Venezuela où il meurt en 1845.",
+   "url": "https://fr.wikipedia.org/wiki/Gregor_MacGregor",
+   "lang": "fr",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/General_Gregor_MacGregor_retouched.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "key": "Gregor MacGregor|Gregor MacGregor"
+  },
+  {
+   "type": "story",
+   "id": "fr:Homme de Piltdown",
+   "name": "Homme de Piltdown",
+   "desc": "fraude paléoanthropologique",
+   "extract": "L'homme de Piltdown, Eoanthropus dawsoni (« l'homme de l'aube de Dawson ») puis Homo dawsoni ou Homo piltdownensis, est une supercherie paléoanthropologique du début du XXe siècle. Lors de sa « découverte » en 1908 à Piltdown au Royaume-Uni, il a été considéré comme un fossile datant de l'Acheuléen (Paléolithique inférieur) et comme un chaînon manquant entre le singe et Homo sapiens en raison de ses caractères simiens (mâchoire inférieure) et humains modernes (calotte crânienne). À l'époque, la seule espèce fossile connue était Homo neanderthalensis, le Pithécanthrope étant controversé. En 1959, des tests démontrèrent sans ambiguïté qu'il s'agissait d'une mystification.\nCette imposture est présentée par certains créationnistes comme une supercherie produite par manque de preuves en faveur de la théorie de l'évolution, et selon des évolutionnistes, comme une plaisanterie à laquelle un étudiant en théologie catholique à Hastings, Pierre Teilhard de Chardin, aurait été impliqué à son insu, invité par le paléontologue Sir Arthur Smith Woodward à la constater.",
+   "url": "https://fr.wikipedia.org/wiki/Homme_de_Piltdown",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Piltdown_man.jpg/960px-Piltdown_man.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "Homme de Piltdown|Piltdown Man"
+  },
+  {
+   "type": "story",
+   "id": "fr:Violet Constance Jessop",
+   "name": "Violet Constance Jessop",
+   "desc": "hôtesse et infirmière britannique",
+   "extract": "Violet Constance Jessop, née le 2 octobre 1887 à Buenos Aires (Argentine) et morte le 5 mai 1971 à Great Ashfield (Angleterre), est une hôtesse et infirmière britannique. Elle est surtout connue pour avoir survécu aux principaux accidents des trois sister-ships géants de la White Star Line, les navires de la classe Olympic. En effet, elle sert comme hôtesse à bord de l’Olympic quand il heurte le croiseur HMS Hawke le 20 septembre 1911. Elle se trouve également à bord du Titanic lorsqu’il fait naufrage le 15 avril 1912, et sert en tant qu’infirmière volontaire à bord du Britannic lorsqu’il fait naufrage en mer Égée le 21 novembre 1916.\nAu total, Violet Jessop sert pendant 44 années en mer, de 1908 à 1952. Durant sa retraite, elle écrit ses mémoires et donne, lors de la sortie du film Atlantique, latitude 41°, une interview au Woman Magazine.",
+   "url": "https://fr.wikipedia.org/wiki/Violet_Constance_Jessop",
+   "lang": "fr",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "key": "Violet Jessop|Violet Jessop"
+  }
+ ]
+}
