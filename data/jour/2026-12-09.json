@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-09",
+ "made": "2026-12-09T16:12+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://prixjeanfrancoisprat.com/artiste/landon-metz-2/",
+   "url": "https://prixjeanfrancoisprat.com/artiste/landon-metz-2/",
+   "desc": "Prix Jean-François Prat",
+   "name": "Landon Metz",
+   "born": null,
+   "bornWord": null,
+   "ba": true,
+   "srcName": "Prix Jean-François Prat",
+   "note": "Prix Jean-François Prat",
+   "extract": "La pratique de Landon Metz s’articule autour de la peinture mais intègre également le vocabulaire de la sculpture. Ses peintures abstraites aux formes biomorphiques sont des outils permettant d’interagir avec l’architecture et de susciter l’engagement du regardeur dans une sorte de chorégraphie à trois. Le silence, le rythme et la répétition ont tous une grande influence et découlent de sa relation à la musique.\nSon travail a été largement exposé aux États-Unis et dans le reste du monde, notamment à la Villa Médicis, Rome (2018), à l’ADN Collection, Bolzano (2014) et au Retrospective, Hudson (2014) ainsi que dans des expositions individuelles aux galeries Sean Kelly, New York (2018), Von Bartha, Bale (2018), Andersen’s, Copenhague (2017) Massimo Minini et Francesca Minini (2016). Landon Metz est également le cofondateur de Off-White Publications.\n. Galerie Von Bartha (Bâle) . Galerie Francesca Minini (Milan) . Galerie Sean Kelly (New York)\nEmil SENNEWALD (critique d’art et directeur de la programmation artistique des Beaux-Arts de Paris) présente le travail de Landon METZ devant le jury, le 27 juin 2019 à la Fondation Bredin Prat à Paris.",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/LMe_ArtistPortrait_2017_Photo-Carmen-Chan-fo-Cereal-Magazine-768x1151.jpg",
+     "full": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/LMe_ArtistPortrait_2017_Photo-Carmen-Chan-fo-Cereal-Magazine-768x1151.jpg",
+     "page": "https://prixjeanfrancoisprat.com/artiste/landon-metz-2/"
+    },
+    {
+     "title": "",
+     "cap": "Untitled, 2016 Teinture sur toile 130 x 104,5 (x 2 panneaux) Courtesy Von Bartha (Bâle)",
+     "year": null,
+     "img": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/Landon-Metz-Photo-1-1-400x400.jpg",
+     "full": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/Landon-Metz-Photo-1-1-400x400.jpg",
+     "page": "https://prixjeanfrancoisprat.com/artiste/landon-metz-2/"
+    },
+    {
+     "title": "",
+     "cap": "Untitled, 2013 Teinture sur toile 167 x 127 in. (x 2 panels) Courtesy Von Bartha (Bâle)",
+     "year": null,
+     "img": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/Landon-Metz-Photo-2-1-400x400.jpg",
+     "full": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/Landon-Metz-Photo-2-1-400x400.jpg",
+     "page": "https://prixjeanfrancoisprat.com/artiste/landon-metz-2/"
+    },
+    {
+     "title": "",
+     "cap": "Vue d’exposition Fourth Wall, Fourth Wall, Chanf, 2018 Courtesy Ben Koechlin & Von Bartha (Bâle)",
+     "year": null,
+     "img": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/Landon-Metz-Photo-3-1-400x400.jpg",
+     "full": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/Landon-Metz-Photo-3-1-400x400.jpg",
+     "page": "https://prixjeanfrancoisprat.com/artiste/landon-metz-2/"
+    },
+    {
+     "title": "",
+     "cap": "Untitled, 2017, Teinture sur toile 65,14 x 52,11 cm Courtesy galerie VI, VII (Oslo)",
+     "year": null,
+     "img": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/Landon-Metz-Untitled-2017-400x400.jpg",
+     "full": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/Landon-Metz-Untitled-2017-400x400.jpg",
+     "page": "https://prixjeanfrancoisprat.com/artiste/landon-metz-2/"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://prixjeanfrancoisprat.com/wp-content/uploads/2019/04/LMe_ArtistPortrait_2017_Photo-Carmen-Chan-fo-Cereal-Magazine-768x1151.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q15061209",
+   "id": "fr:Adolphe Charlemagne",
+   "name": "Adolphe Charlemagne",
+   "desc": "peintre russe",
+   "birth": 1826,
+   "death": 1901,
+   "extract": "Adolphe Charlemagne (en russe : Шарлемань, Адольф Иосифович, Шарлемань-Боде), né le 20 décembre 1826 à Saint-Pétersbourg et mort le 13 février 1901 dans la même ville, est un peintre russe et un artiste graphique russe de l'époque des Réformes d'Alexandre II et des Contreréformes d'Alexandre III, descendant de la famille française des Charlemagne-Baudet qui étaient actifs à Saint-Pétersbourg. C'est un maître en peinture sur des sujets historiques et de batailles et travaille aussi comme artiste de théâtre et décorateur-ornementaliste. Il est l'auteur du tirage le plus célèbre de cartes à jouer en Russie, appelées jeu en papier satiné dit ''de satin'' ou encore ''Atlas'', auteur également des uniformes des maures de cour. Il est nommé académicien en 1859 et professeur, en 1867, à l'Académie russe des beaux-arts.",
+   "url": "https://fr.wikipedia.org/wiki/Adolphe_Charlemagne",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Field Marshal Alexander Suvorov at the top of the St. Gotthard September 13, 1799",
+     "year": 1855,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolphe%20Charlemagne%20-%20Le%20mar%C3%A9chal%20Alexandre%20Souvorov%20au%20sommet%20du%20Saint-Gothard%2C%2013%20septembre%201799%20%281855%29.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolphe%20Charlemagne%20-%20Le%20mar%C3%A9chal%20Alexandre%20Souvorov%20au%20sommet%20du%20Saint-Gothard%2C%2013%20septembre%201799%20%281855%29.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Adolphe_Charlemagne_-_Le_mar%C3%A9chal_Alexandre_Souvorov_au_sommet_du_Saint-Gothard%2C_13_septembre_1799_%281855%29.jpg",
+     "file": "adolphe charlemagne - le maréchal alexandre souvorov au sommet du saint-gothard, 13 septembre 1799 (1855).jpg"
+    },
+    {
+     "title": "Шарлеман А. И., профессор живописи. ~1880е гг (p)Кон.XIX-нач.XXвв ГИМ e1t3",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/4/48/%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD_%D0%90._%D0%98.%2C_%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%BE%D1%80_%D0%B6%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81%D0%B8._~1880%D0%B5_%D0%B3%D0%B3_%28p%29%D0%9A%D0%BE%D0%BD.XIX-%D0%BD%D0%B0%D1%87.XX%D0%B2%D0%B2_%D0%93%D0%98%D0%9C_e1t3.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD%20%D0%90.%20%D0%98.%2C%20%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%BE%D1%80%20%D0%B6%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81%D0%B8.%20~1880%D0%B5%20%D0%B3%D0%B3%20%28p%29%D0%9A%D0%BE%D0%BD.XIX-%D0%BD%D0%B0%D1%87.XX%D0%B2%D0%B2%20%D0%93%D0%98%D0%9C%20e1t3.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD_%D0%90._%D0%98.,_%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%BE%D1%80_%D0%B6%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81%D0%B8._~1880%D0%B5_%D0%B3%D0%B3_(p)%D0%9A%D0%BE%D0%BD.XIX-%D0%BD%D0%B0%D1%87.XX%D0%B2%D0%B2_%D0%93%D0%98%D0%9C_e1t3.jpg",
+     "file": "шарлеман а. и., профессор живописи. ~1880е гг (p)кон.xix-нач.xxвв гим e1t3.jpg"
+    },
+    {
+     "title": "Русские в Париже. Шарлемань",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2_%D0%9F%D0%B0%D1%80%D0%B8%D0%B6%D0%B5._%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD%D1%8C.png/960px-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2_%D0%9F%D0%B0%D1%80%D0%B8%D0%B6%D0%B5._%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD%D1%8C.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B2%20%D0%9F%D0%B0%D1%80%D0%B8%D0%B6%D0%B5.%20%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD%D1%8C.png?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2_%D0%9F%D0%B0%D1%80%D0%B8%D0%B6%D0%B5._%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD%D1%8C.png",
+     "file": "русские в париже. шарлемань.png"
+    },
+    {
+     "title": "Преображенский полк. Рядовой, Сержант, Офицер - 1695-1700г Шарлеман.e1t",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D0%BA._%D0%A0%D1%8F%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9%2C_%D0%A1%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D1%82%2C_%D0%9E%D1%84%D0%B8%D1%86%D0%B5%D1%80_-_1695-1700%D0%B3_%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD.e1t.jpg/960px-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D0%BA._%D0%A0%D1%8F%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9%2C_%D0%A1%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D1%82%2C_%D0%9E%D1%84%D0%B8%D1%86%D0%B5%D1%80_-_1695-1700%D0%B3_%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD.e1t.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BB%D0%BA.%20%D0%A0%D1%8F%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9%2C%20%D0%A1%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D1%82%2C%20%D0%9E%D1%84%D0%B8%D1%86%D0%B5%D1%80%20-%201695-1700%D0%B3%20%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD.e1t.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D0%BA._%D0%A0%D1%8F%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9,_%D0%A1%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D1%82,_%D0%9E%D1%84%D0%B8%D1%86%D0%B5%D1%80_-_1695-1700%D0%B3_%D0%A8%D0%B0%D1%80%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD.e1t.jpg",
+     "file": "преображенский полк. рядовой, сержант, офицер - 1695-1700г шарлеман.e1t.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolphe%20Charlemagne%20-%20Le%20mar%C3%A9chal%20Alexandre%20Souvorov%20au%20sommet%20du%20Saint-Gothard%2C%2013%20septembre%201799%20%281855%29.jpg?width=520"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q9014189",
+   "id": "fr:José López Enguídanos",
+   "name": "José López Enguídanos",
+   "desc": "peintre, dessinateur et graveur espagnol",
+   "birth": 1751,
+   "death": 1812,
+   "extract": "José López Enguídanos (Valence, 1751 — Madrid, 1812) est un peintre, dessinateur et graveur espagnol.\nIl est le frère des graveurs Vicente et Tomás López Enguídanos.",
+   "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_L%C3%B3pez_Engu%C3%ADdanos",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Skeleton Family",
+     "year": 1800,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Familia%20de%20esqueletos%20%28Jos%C3%A9%20L%C3%B3pez%20Engu%C3%ADdanos%2C%20MRABASF%2078%29%2001.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Familia%20de%20esqueletos%20%28Jos%C3%A9%20L%C3%B3pez%20Engu%C3%ADdanos%2C%20MRABASF%2078%29%2001.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Familia_de_esqueletos_%28Jos%C3%A9_L%C3%B3pez_Engu%C3%ADdanos%2C_MRABASF_78%29_01.jpg",
+     "file": "familia de esqueletos (josé lópez enguídanos, mrabasf 78) 01.jpg"
+    },
+    {
+     "title": "Mona Lisa detail eyes",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mona_Lisa_detail_eyes.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Mona%20Lisa%20detail%20eyes.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_detail_eyes.jpg",
+     "file": "mona lisa detail eyes.jpg"
+    },
+    {
+     "title": "El emperador Heraclio carga con la cruz",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Lopez_enguidanos-heraclio.JPG?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Lopez%20enguidanos-heraclio.JPG?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Lopez_enguidanos-heraclio.JPG",
+     "file": "lopez enguidanos-heraclio.jpg"
+    },
+    {
+     "title": "Bodegón",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Lopez_enguidanos-bodegon.JPG?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Lopez%20enguidanos-bodegon.JPG?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Lopez_enguidanos-bodegon.JPG",
+     "file": "lopez enguidanos-bodegon.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Familia%20de%20esqueletos%20%28Jos%C3%A9%20L%C3%B3pez%20Engu%C3%ADdanos%2C%20MRABASF%2078%29%2001.jpg?width=520"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "fr:Tempête solaire de 1859",
+   "name": "Tempête solaire de 1859",
+   "desc": "série d'éruptions solaires ayant eu lieu à la fin de l'été 1859 et ayant notablement affecté la Terre",
+   "extract": "La tempête solaire de 1859, également connue sous le nom d'événement de Carrington — du nom de l'astronome britannique Richard Carrington qui l'étudia — résulte d'une série d'éruptions solaires ayant eu lieu à la fin de l'été 1859 et ayant notablement affecté la Terre. Elle a notamment produit de très nombreuses aurores polaires visibles jusque dans certaines régions tropicales et a fortement perturbé les télécommunications par télégraphe électrique. Cette éruption est utilisée comme modèle afin de prévoir les conséquences qu'une tempête solaire extrême serait susceptible de causer aux télécommunications à l'échelle mondiale, à la stabilité de la distribution d'électricité et au bon fonctionnement des satellites artificiels.",
+   "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAte_solaire_de_1859",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Carrington_Richard_drawing_of_1859_sunspots.jpeg/960px-Carrington_Richard_drawing_of_1859_sunspots.jpeg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "Tempête solaire de 1859|Carrington Event"
+  },
+  {
+   "type": "story",
+   "id": "fr:Messages d'avertissement de longue durée sur les déchets nucléaires",
+   "name": "Messages d'avertissement de longue durée sur les déchets nucléaires",
+   "desc": "",
+   "extract": "Les messages d'avertissement de longue durée sur les déchets nucléaires sont destinés à empêcher toute intrusion humaine dans les centres de stockage des déchets nucléaires dans un futur lointain, d'un ordre de grandeur égal ou supérieur à 10 000 ans. La sémiotique nucléaire est un domaine de recherche interdisciplinaire, développé en premier par le groupe de travail sur l'interférence humaine, ce depuis 1981.",
+   "url": "https://fr.wikipedia.org/wiki/Messages_d%27avertissement_de_longue_dur%C3%A9e_sur_les_d%C3%A9chets_nucl%C3%A9aires",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Logo_iso_radiation.svg/960px-Logo_iso_radiation.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Long-time nuclear waste warning messages"
+  },
+  {
+   "type": "story",
+   "id": "fr:D. B. Cooper",
+   "name": "D. B. Cooper",
+   "desc": "pseudonyme utilisé par un pirate de l’air",
+   "extract": "D. B. Cooper est le pseudonyme d'un pirate de l’air qui a détourné le 24 novembre 1971 le vol 305 de Northwest Orient Airlines reliant Portland à Seattle dans le nord-ouest des États-Unis. Cooper exigea et reçut une rançon de 200 000 USD, puis sauta en parachute depuis le Boeing 727 en plein vol.\nLe nom de D. B. Cooper est resté dans la culture populaire, mais c'est une erreur relayée par la presse : il avait en effet embarqué sous le nom de Dan Cooper, et son identité réelle demeure inconnue.\nLes recherches n’ont pas permis de déterminer précisément où Cooper avait sauté ni d'expliquer ce qui s’est passé après son saut. Seuls ont été retrouvés des billets de la rançon, environ 6 000 USD, échoués sur les rives du fleuve Columbia, et une affichette concernant la sortie de la porte-escalier ventrale arrière de l'avion.\nLe 12 juillet 2016, le FBI abandonne officiellement son enquête (du nom de code Norjak) après avoir exploré toutes les pistes crédibles, sans succès. Mais la nature de la fuite de Cooper et l’incertitude sur ce qui lui est arrivé continuent d'intriguer chercheurs amateurs et opinion publique, et ont inspiré de nombreux auteurs d'œuvres de fiction.",
+   "url": "https://fr.wikipedia.org/wiki/D._B._Cooper",
+   "lang": "fr",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f3/DBCooper.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "key": "D. B. Cooper|D. B. Cooper"
+  }
+ ]
+}
