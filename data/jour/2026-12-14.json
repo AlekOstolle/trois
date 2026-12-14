@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-14",
+ "made": "2026-12-14T18:47+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://francoiseartmemo.fr/artiste/margaret-dearing/",
+   "url": "https://francoiseartmemo.fr/artiste/margaret-dearing/",
+   "desc": "Née en 1979. Françoise art memo",
+   "name": "Margaret Dearing",
+   "born": 1979,
+   "bornWord": "Née",
+   "ba": false,
+   "srcName": "Françoise art memo",
+   "note": "Françoise art memo",
+   "extract": "Née en 1979, Margaret Dearing vit et travaille à Paris. Elle est diplômée de l’Ecole Nationale Supérieure d’Arts de Paris-Cergy en 2001, puis de l’École Nationale Supérieure de la Photographie, à Arles, en 2004.\nSes ensembles de photographies se composent autour de questions liées à l’architecture, à l’urbanisme, au paysage, pour évoquer les statuts ou mutations de différents types de territoires dans le contexte de la mondialisation. Elle s’intéresse à l’organisation des espaces et des circulations, aux relations formelles et temporelles entre espaces construits ou naturels, à la difficulté d’habiter un lieu. Si le travail s’initie par l’observation et l’expérience des territoires étudiés, des rencontres avec des personnes qui y habitent ou travaillent nourrissent les projets. Des portraits posés créent un écho à ces échanges.\nLaissant une grande place au hors-champ, le travail de prise de vue et de mise en séquence des images est sous-tendu par l’idée de traduire une étendue, un flux, un continuum, en articulant espaces et présences.\nSes photographies ont été montrées lors d’expositions personnelles à la Progress Gallery, Paris (2015, 2020); ; à la Couleuvre, Saint-Ouen (2016); à la Galerie Lumière d’Encre, Céret (2018); à la Maison Diaphane, Clermont de l’Oise (2018); aux Photaumnales, Clermont de l’Oise (2019). En 2018 et 2019 elle articule projets de création photographique et ateliers en milieu scolaire lors de deux résidences avec Diaphane, pôle photographi",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/margaret-dearing.jpg",
+     "full": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/margaret-dearing.jpg",
+     "page": "https://francoiseartmemo.fr/artiste/margaret-dearing/"
+    },
+    {
+     "title": "",
+     "cap": "Ici, 2014",
+     "year": null,
+     "img": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/ici-vue-expo-250x250.jpg",
+     "full": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/ici-vue-expo-250x250.jpg",
+     "page": "https://francoiseartmemo.fr/artiste/margaret-dearing/"
+    },
+    {
+     "title": "",
+     "cap": "Là, 2018",
+     "year": null,
+     "img": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/dsc9914b-250x250.jpg",
+     "full": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/dsc9914b-250x250.jpg",
+     "page": "https://francoiseartmemo.fr/artiste/margaret-dearing/"
+    },
+    {
+     "title": "",
+     "cap": "Sous-sol 1 / Sous sol 2 / Sous-sol 3, 2019-20",
+     "year": null,
+     "img": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/accrochage-photaumanles-250x250.jpg",
+     "full": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/accrochage-photaumanles-250x250.jpg",
+     "page": "https://francoiseartmemo.fr/artiste/margaret-dearing/"
+    },
+    {
+     "title": "",
+     "cap": "Sous-sol 1 / Sous sol 2 / Sous-sol 3_13, 2019-20",
+     "year": null,
+     "img": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/13b-esplanade-h-de-dos-imperb-r-250x250.jpg",
+     "full": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/13b-esplanade-h-de-dos-imperb-r-250x250.jpg",
+     "page": "https://francoiseartmemo.fr/artiste/margaret-dearing/"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://francoiseartmemo.fr/fam-content/uploads/2021/03/margaret-dearing.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q5588004",
+   "id": "en:Gottfred Eickhoff",
+   "name": "Gottfred Eickhoff",
+   "desc": "Danish sculptor (1902-82)",
+   "birth": 1902,
+   "death": 1982,
+   "extract": "Gottfred Eickhoff (11 April 1902 in Frederiksberg – 26 July 1982) was a Danish sculptor. Inspired by French trends, his work contrasted with that of his predecessors, exhibiting a spirit of harmony, peace and balance.",
+   "url": "https://en.wikipedia.org/wiki/Gottfred_Eickhoff",
+   "lang": "en",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Shadow of Gottfred Eickhoff's Guapa on the wall of Thorvaldsens Museum",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Shadow_of_Gottfred_Eickhoff%27s_Guapa_on_the_wall_of_Thorvaldsens_Museum.JPG/960px-Shadow_of_Gottfred_Eickhoff%27s_Guapa_on_the_wall_of_Thorvaldsens_Museum.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/Shadow%20of%20Gottfred%20Eickhoff%27s%20Guapa%20on%20the%20wall%20of%20Thorvaldsens%20Museum.JPG?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Shadow_of_Gottfred_Eickhoff%27s_Guapa_on_the_wall_of_Thorvaldsens_Museum.JPG",
+     "file": "shadow of gottfred eickhoff's guapa on the wall of thorvaldsens museum.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Shadow_of_Gottfred_Eickhoff%27s_Guapa_on_the_wall_of_Thorvaldsens_Museum.JPG/960px-Shadow_of_Gottfred_Eickhoff%27s_Guapa_on_the_wall_of_Thorvaldsens_Museum.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q929684",
+   "id": "fr:Giovanni Angelo Borroni",
+   "name": "Giovanni Angelo Borroni",
+   "desc": "peintre italien",
+   "birth": 1684,
+   "death": 1772,
+   "extract": "Giovanni Angelo Borroni (né le 2 septembre 1684 à Crémone en Lombardie et mort à Milan le 2 août 1772) est un peintre italien baroque du XVIIIe siècle.",
+   "url": "https://fr.wikipedia.org/wiki/Giovanni_Angelo_Borroni",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "La Naissance de Vénus .",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Venus_botticelli_detail.jpg/960px-Venus_botticelli_detail.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Venus%20botticelli%20detail.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Venus_botticelli_detail.jpg",
+     "file": "venus botticelli detail.jpg"
+    },
+    {
+     "title": "Pierre-Augustin Caron de Beaumarchais par Jean-Marc Nattier",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Pierre-Augustin_Caron_de_Beaumarchais_par_Jean-Marc_Nattier.jpg/960px-Pierre-Augustin_Caron_de_Beaumarchais_par_Jean-Marc_Nattier.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Pierre-Augustin%20Caron%20de%20Beaumarchais%20par%20Jean-Marc%20Nattier.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Pierre-Augustin_Caron_de_Beaumarchais_par_Jean-Marc_Nattier.jpg",
+     "file": "pierre-augustin caron de beaumarchais par jean-marc nattier.jpg"
+    },
+    {
+     "title": "Peintre",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Peintre.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Peintre.png?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Peintre.png",
+     "file": "peintre.png"
+    },
+    {
+     "title": "Mona Lisa detail eyes",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mona_Lisa_detail_eyes.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Mona%20Lisa%20detail%20eyes.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_detail_eyes.jpg",
+     "file": "mona lisa detail eyes.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Venus_botticelli_detail.jpg/960px-Venus_botticelli_detail.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "fr:Affaire Taman Shud",
+   "name": "Affaire Taman Shud",
+   "desc": "enquête non résolue concernant la découverte d’un cadavre masculin non identifié, le 1er décembre 1948, sur la plage de Somerton, près d'Adélaïde",
+   "extract": "L’affaire Taman Shud, aussi connue sous le nom de « Mystère de l’homme de Somerton », est une affaire qui n’a jamais été résolue, concernant la découverte d’un cadavre masculin non identifié, à 6 h 30, le 1er décembre 1948, sur la plage de Somerton Park, près d'Adélaïde, dans le sud de l’Australie. Le nom de l’affaire provient de la phrase « Tamam shud » – signifiant « fini » ou « terminé » en persan – qui figurait sur la dernière page des Rubaiyat d’Omar Khayyam, retrouvée dans une poche de pantalon de la victime. Lorsque les journaux de l'époque ont évoqué l'affaire, les mots « Tamam Shud » ont été mal orthographiés en « Taman Shud », d'où le nom de l'affaire.\nConsidérée comme « l’un des plus profonds mystères australiens », l’affaire a fait l’objet de nombreuses spéculations qui se poursuivent encore aujourd’hui, concernant l’identité de la victime, les événements ayant conduit à sa mort et les causes du décès.\nL’intérêt du public pour l’affaire a été accentué par de nombreux facteurs : l’époque à laquelle se déroule l’affaire, période de grandes tensions pendant la guerre froide, la présence de ce qui ressemble à un code secret sur un bout de papier retrouvé dans la poche de la victime, l’utilisation d’un poison indétectable, l'incapacité d'identifier la victime et la possibilité d'une histoire d'amour tragique en toile de fond.\nL'essentiel de l'enquête s'est déroulé en Australie, mais des services de police du monde entier ont été mis à contribution, notamment en participant à l'effort pour identifier la victime ou pour faire progresser les pistes internationales.",
+   "url": "https://fr.wikipedia.org/wiki/Affaire_Taman_Shud",
+   "lang": "fr",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5c/SomertonMan2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "key": "Affaire Taman Shud|Tamam Shud case"
+  },
+  {
+   "type": "story",
+   "id": "fr:Hachikō",
+   "name": "Hachikō",
+   "desc": "chien célèbre au Japon",
+   "extract": "Hachikō (ハチ公), né le 10 novembre 1923 et mort le 8 mars 1935, est un chien de race akita. Il est célèbre au Japon pour avoir attendu, quotidiennement et pendant près de dix ans, son maître à la gare de Shibuya (dans l'arrondissement de Shibuya à Tokyo) après la mort de ce dernier.\nPour cela, il a été surnommé Chūken (忠犬, « Chien fidèle »). Une statue, érigée en son honneur à la gare de Shibuya, face au carrefour de Shibuya, est aujourd'hui un lieu très connu de rendez-vous à Tokyo. L'histoire de Hachikō est également à l'origine du regain d'intérêt pour la race des akitas, qui était alors presque éteinte.",
+   "url": "https://fr.wikipedia.org/wiki/Hachik%C5%8D",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Faithful_Dog_Hachiko_Photo.png/960px-Faithful_Dog_Hachiko_Photo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Hachikō"
+  },
+  {
+   "type": "story",
+   "id": "en:Niuas Nobles' constituency",
+   "name": "Niuas Nobles' constituency",
+   "desc": "Electoral constituency in Tonga",
+   "extract": "Niuas is an electoral constituency which sends one representative to the Legislative Assembly of Tonga. It covers the islands of Niuafoʻou and Niuatoputapu.\nSince its inception in 1875, the Assembly has consisted in representatives of the people and in members of the nobility. Following constitutional reforms in 2010, designed to strengthen democracy in the kingdom, the nobility elect nine representatives, while the people elect seventeen. The nobles' constituency in the Niuas thus overlaps with a peoples' constituency, which also elects a single representative.\nMembers of the nobility whose title is attached to lands in the constituency may vote there, and be elected as the constituency's representative. Nobles do not formally stand as candidates, however, and never belong to any political party. Following the 2010 electoral reforms, any person holding more than one title, corresponding to lands in several constituencies, may only vote in one constituency. The titles corresponding to the Niuas are Fotofili, Fusituʻa, Maʻatu and Tangipa, meaning that the constituency may have up to four voters. At present, the holder of the title of Fotofili also holds the title of Kalaniuvalu, which entitles him to vote in the Tongatapu constituency. The Maʻatu title is vacant. Thus, the constituency actually consists in between two and three voters.",
+   "url": "https://en.wikipedia.org/wiki/Niuas_Nobles%27_constituency",
+   "lang": "en",
+   "thumb": null,
+   "key": "-|Niuas Nobles' constituency"
+  }
+ ]
+}
