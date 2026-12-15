@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-15",
+ "made": "2026-12-15T22:56+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://beauxartsparis.fr/fr/Oeuvre/marine-ducroux-gazio-prix-des-fondations-2026",
+   "url": "https://beauxartsparis.fr/fr/Oeuvre/marine-ducroux-gazio-prix-des-fondations-2026",
+   "desc": "Prix de volume / installation Marguerite et Méthode Keskar, Prix des Fondations 2026",
+   "name": "Marine Ducroux Gazio",
+   "born": null,
+   "bornWord": null,
+   "ba": true,
+   "srcName": "Beaux-Arts de Paris",
+   "note": "Prix de volume / installation Marguerite et Méthode Keskar, Prix des Fondations 2026",
+   "extract": "Diplômée en 2025 des Beaux-Arts de Paris et en 2023 de l’École Nationale des Arts Décoratifs de Paris avec les Félicitations du Jury, Marine Ducroux-Gazio vit et travaille à Paris. Elle a notamment montré son travail à Bétonsalon, au Musée du Louvre, au Palais des Beaux-Arts, aux Magasins Généraux ou encore à la Galerie du Crous de Paris.\nSon travail se construit à travers des dispositifs de sculpture, d’installation et de cinéma qui articulent montage, espace et récit, et produisent des situations de perception ouvertes, où se rejouent les relations entre images, seuils et corps. Par son travail, elle cherche à réintroduire de l’émerveillement et de l’ambiguïté dans les récits du Capitalocène : elle crée des espaces qui déjouent les logiques productivistes et réveillent nos sensibilités aux rythmes cachés du monde.",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "The Rainmaker I (Le Magicien), vue de Felicità, Palais des Beaux-Arts, boucle vidéo 4k, 7 mn, 2026",
+     "year": null,
+     "img": "https://beauxartsparis.fr/sites/default/files/2026-06/marine-ducroux-gazio.jpg",
+     "full": "https://beauxartsparis.fr/sites/default/files/2026-06/marine-ducroux-gazio.jpg",
+     "page": "https://beauxartsparis.fr/fr/Oeuvre/marine-ducroux-gazio-prix-des-fondations-2026"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://beauxartsparis.fr/sites/default/files/2026-06/marine-ducroux-gazio.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q21395955",
+   "id": "fr:Armand Jamar",
+   "name": "Armand Jamar",
+   "desc": "peintre belge (1870-1946)",
+   "birth": 1870,
+   "death": 1946,
+   "extract": "Armand Jamar (de son nom complet Armand Gustave Gérard Jamar), né en 1870 à Liège et mort en 1946 à Saint-Gilles, est un peintre belge.",
+   "url": "https://fr.wikipedia.org/wiki/Armand_Jamar",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "La Divina Commedia - Le Purgatoire (02)",
+     "year": 1939,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Armand%20Jamar%20-%20La%20Divina%20Commedia%20-%20Le%20Purgatoire%20%2802%29.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Armand%20Jamar%20-%20La%20Divina%20Commedia%20-%20Le%20Purgatoire%20%2802%29.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Armand_Jamar_-_La_Divina_Commedia_-_Le_Purgatoire_%2802%29.jpg",
+     "file": "armand jamar - la divina commedia - le purgatoire (02).jpg"
+    },
+    {
+     "title": "La Divina Commedia - Le Purgatoire",
+     "year": 1939,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Armand%20Jamar%20-%20La%20Divina%20Commedia%20-%20Le%20Purgatoire%20%2801%29.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Armand%20Jamar%20-%20La%20Divina%20Commedia%20-%20Le%20Purgatoire%20%2801%29.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Armand_Jamar_-_La_Divina_Commedia_-_Le_Purgatoire_%2801%29.jpg",
+     "file": "armand jamar - la divina commedia - le purgatoire (01).jpg"
+    },
+    {
+     "title": "La Divina Commedia - L'enfer chant XXVIII",
+     "year": 1939,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Armand%20Jamar%20-%20La%20Divina%20Commedia%20-%20L%27enfer%20chant%20XXVIII.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Armand%20Jamar%20-%20La%20Divina%20Commedia%20-%20L%27enfer%20chant%20XXVIII.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Armand_Jamar_-_La_Divina_Commedia_-_L%27enfer_chant_XXVIII.jpg",
+     "file": "armand jamar - la divina commedia - l'enfer chant xxviii.jpg"
+    },
+    {
+     "title": "La Divina Commedia - L'enfer - Chant 3 - Les guêpes et les mouches",
+     "year": 1939,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Armand%20Jamar%20-%20La%20Divina%20Commedia%20-%20L%27enfer%20-%20Chant%203%20-%20Les%20gu%C3%AApes%20et%20les%20mouches.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Armand%20Jamar%20-%20La%20Divina%20Commedia%20-%20L%27enfer%20-%20Chant%203%20-%20Les%20gu%C3%AApes%20et%20les%20mouches.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Armand_Jamar_-_La_Divina_Commedia_-_L%27enfer_-_Chant_3_-_Les_gu%C3%AApes_et_les_mouches.jpg",
+     "file": "armand jamar - la divina commedia - l'enfer - chant 3 - les guêpes et les mouches.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Armand%20Jamar%20-%20La%20Divina%20Commedia%20-%20Le%20Purgatoire%20%2802%29.jpg?width=520"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q16066105",
+   "id": "en:Catherine Andras",
+   "name": "Catherine Andras",
+   "desc": "English sculptor (1775–1860)",
+   "birth": 1775,
+   "death": 1860,
+   "extract": "Catherine Andras (1775–1860) was an English sculptor best known for her wax models. She was active as an artist until 1855 and died in London in 1860.",
+   "url": "https://en.wikipedia.org/wiki/Catherine_Andras",
+   "lang": "en",
+   "artsy": null,
+   "works": [
+    {
+     "title": "George III (1738–1820), King of England (1760–1820)",
+     "year": 1820,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20III%20%281738%E2%80%931820%29%2C%20King%20of%20England%20%281760%E2%80%931820%29%20MET%20DP-13721-047.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20III%20%281738%E2%80%931820%29%2C%20King%20of%20England%20%281760%E2%80%931820%29%20MET%20DP-13721-047.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:George_III_%281738%E2%80%931820%29%2C_King_of_England_%281760%E2%80%931820%29_MET_DP-13721-047.jpg",
+     "file": "george iii (1738–1820), king of england (1760–1820) met dp-13721-047.jpg"
+    },
+    {
+     "title": "Catherine andras, rose bruce, vedova del reverendo samuel bruce, 1799, in cera",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Catherine_andras%2C_rose_bruce%2C_vedova_del_reverendo_samuel_bruce%2C_1799%2C_in_cera.jpg/960px-Catherine_andras%2C_rose_bruce%2C_vedova_del_reverendo_samuel_bruce%2C_1799%2C_in_cera.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/Catherine%20andras%2C%20rose%20bruce%2C%20vedova%20del%20reverendo%20samuel%20bruce%2C%201799%2C%20in%20cera.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Catherine_andras,_rose_bruce,_vedova_del_reverendo_samuel_bruce,_1799,_in_cera.jpg",
+     "file": "catherine andras, rose bruce, vedova del reverendo samuel bruce, 1799, in cera.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20III%20%281738%E2%80%931820%29%2C%20King%20of%20England%20%281760%E2%80%931820%29%20MET%20DP-13721-047.jpg?width=520"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "fr:Danemark (pays constitutif)",
+   "name": "Danemark (pays constitutif)",
+   "desc": "État en Europe du Nord et en Amérique du Nord",
+   "extract": "Le Danemark, aussi appelé « Danemark métropolitain » (pour le différencier du royaume de Danemark), est, avec les Îles Féroé et le Groenland, l'un des trois pays constitutifs du royaume de Danemark.",
+   "url": "https://fr.wikipedia.org/wiki/Danemark_(pays_constitutif)",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/960px-Flag_of_Denmark.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Denmark"
+  },
+  {
+   "type": "story",
+   "id": "fr:Mont Washington (New Hampshire)",
+   "name": "Mont Washington (New Hampshire)",
+   "desc": "la plus haute montagne du New Hampshire, aux États-Unis",
+   "extract": "Le mont Washington est le point culminant du Nord-Est des États-Unis avec une altitude de 1 917 mètres. Il se situe dans les montagnes Blanches dans le comté de Coös. La plus grande partie du mont se situe dans la forêt nationale de White Mountain et le parc d'État du Mont-Washington.",
+   "url": "https://fr.wikipedia.org/wiki/Mont_Washington_(New_Hampshire)",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mt._Washington_from_Bretton_Woods.JPG/960px-Mt._Washington_from_Bretton_Woods.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Mount Washington (New Hampshire)"
+  },
+  {
+   "type": "story",
+   "id": "en:Coin-operated-locker babies",
+   "name": "Coin-operated-locker babies",
+   "desc": "Aspect of child abuse in Japan",
+   "extract": "Coin-operated-locker babies or coin-locker babies (Japanese: コインロッカーベイビー, romanized: koinrokkābeibī, lit. 'coin locker baby') are victims of child abuse that have occurred in Japan, in which infants are left in public lockers. There are two main variables that account for the differences in frequency and the type of these child abuse cases: social and economical. Predominantly affecting newborns and male babies, the murder of infants became a form of population control in Japan, being discovered 1–3 months after death, wrapped in plastic and appearing to have died of asphyxiation. The presumption is that such lockers are regularly checked by attendants and the infant will be found quickly; however, most are found dead. Between 1980 and 1990, there were 191 reported cases of infants which died in coin-operated lockers, which made up about 6 percent of all infanticides in the decade.\nHydrostatic lung tests, stomach and bowel tests can be performed by medical examiners or forensic pathologists, but the specific cause of death is often difficult to ascertain due to decomposition. In Japan, if a baby is determined to have been born alive, the mother is charged with homicide and the abandonment of a corpse. However, if the baby is proven to have been stillborn, the mother is charged only with the abandonment of a corpse. If the mother of the baby is discovered, she is rarely sentenced because she is considered to have been in a mentally unstable situation during and after the pregnancy. The grounds for this judgment have a historical precedent.\nThe regional government of Osaka organized a group dealing with the detection and protection of abused and neglected children. In 1993, a manual regarding child abuse was published, but the national Japanese judicial administration still uses old laws for child abuse cases.\nIn response to certain actions, in 1981, the number of cases began to decrease. These actions included the relocation of coin-lockers to make them more visible, with additional patrol assigned to monitor the locker locations. Further, the publication of the term and problem led to the recognition by the general public in Japan, leading to stronger education about contraception to decrease the number of unwanted babies. Though the Osaka government organized group created programs, such as Baby Hatch, this is still a prevalent issue in Japan. In Kumamoto prefecture, Jikei hospital's baby hatch program, \"Konotori no yurikago\" (\"Stork's Cradle\"), modeled after German Babyklappen, was said to encourage child abandonment after news that a three-year-old child was left on the first day of operation on May 10, 2007, increasing criticism of the program.\nAn adoption system proposed by Noboru Kikuta that protected the biological mothers' records of child birth and adoption had also been proposed but was not recognized in the special adoption system in 1987.\nDuring the 1970s, reported cases of coin-locker babies increased along with other news of maternal filicide. The women's liberation movement, ūman ribu, was concerned with the biased treatment against criminalized mothers and criticized Japan's family institution. Maternal filicide was interpreted as a violent reaction against being forced into socially accepted spousal and maternal roles.",
+   "url": "https://en.wikipedia.org/wiki/Coin-operated-locker_babies",
+   "lang": "en",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Coin-operated_locker_at_Kibukawa_station.jpg/960px-Coin-operated_locker_at_Kibukawa_station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Coin-operated-locker babies"
+  }
+ ]
+}
