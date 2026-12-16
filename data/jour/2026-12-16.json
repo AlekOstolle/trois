@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-16",
+ "made": "2026-12-16T14:39+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://www.galeriemartel.com/artistes/ugo-bienvenu/",
+   "url": "https://www.galeriemartel.com/artistes/ugo-bienvenu/",
+   "desc": "Né en 1987. Galerie Martel",
+   "name": "Ugo Bienvenu",
+   "born": 1987,
+   "bornWord": "Né",
+   "ba": false,
+   "srcName": "Galerie Martel",
+   "note": "Galerie Martel",
+   "extract": "Né le 10 mai 1987, Ugo Bienvenu est un auteur, réalisateur et dessinateur français dont l’œuvre, à la frontière de l’animation, du cinéma et de la bande dessinée, s’impose comme l’une des plus singulières de la scène contemporaine.\nFils d’une graphiste et d’un diplomate, il passe son enfance entre le Guatemala, le Tchad et le Mexique, une trajectoire cosmopolite qui nourrit très tôt son imaginaire visuel. À quinze ans, il revient en France pour intégrer l’École Estienne, puis poursuit ses études aux Gobelins, avant d’être accueilli au California Institute of the Arts à Los Angeles. De retour à Paris, il rejoint le programme « Image temps réel » de l’ENSAD et se tourne vers des formes d’animation expérimentales, qu’il prolonge ensuite au sein du cursus européen Animation sans frontières.\nArtiste précoce, il auto-édite dès l’âge de seize ans ses premiers mini-comics et fanzines. Encore lycéen, il lance Optic Nerve , série intimiste profondément ancrée dans l’observation du quotidien. À partir de 1994, alors qu’il n’a que vingt ans, l’éditeur canadien Drawn & Quarterly reprend la publication de la série, lui offrant une audience internationale. Devenue l’une des œuvres phares de la bande dessinée indépendante nord-américaine, Optic Nerve s’impose par son regard d’une grande acuité sur les relations humaines, la solitude, les maladresses affectives et les failles intimes qui traversent la vie moderne. Publiée de manière irrégulière mais poursuivie sur plusieurs décennies, elle de",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://www.galeriemartel.com/wp-content/uploads/2025/12/pref._sys__portrait_ugo-e53ce.jpg",
+     "full": "https://www.galeriemartel.com/wp-content/uploads/2025/12/pref._sys__portrait_ugo-e53ce.jpg",
+     "page": "https://www.galeriemartel.com/artistes/ugo-bienvenu/"
+    },
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://www.galeriemartel.com/wp-content/uploads/2026/04/UGO-BIENVENU-INVITATION-MARTEL-PARIS-copie-1.jpg",
+     "full": "https://www.galeriemartel.com/wp-content/uploads/2026/04/UGO-BIENVENU-INVITATION-MARTEL-PARIS-copie-1.jpg",
+     "page": "https://www.galeriemartel.com/artistes/ugo-bienvenu/"
+    },
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://www.galeriemartel.com/wp-content/uploads/2025/09/NEUVIEME-ART-WEB-TITRE.jpg",
+     "full": "https://www.galeriemartel.com/wp-content/uploads/2025/09/NEUVIEME-ART-WEB-TITRE.jpg",
+     "page": "https://www.galeriemartel.com/artistes/ugo-bienvenu/"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://www.galeriemartel.com/wp-content/uploads/2025/12/pref._sys__portrait_ugo-e53ce.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q1103556",
+   "id": "en:Ede Kallós",
+   "name": "Ede Kallós",
+   "desc": "Hungarian sculptor",
+   "birth": 1866,
+   "death": 1950,
+   "extract": "Ede Kallós (born Éliás Klein; February 17, 1866 in Hódmezővásárhely – March 11, 1950 in Budapest) was a Hungarian sculptor of Jewish heritage. His sculptural style integrated elements of realism and academism style mainly engaged in creating art for tombs.",
+   "url": "https://en.wikipedia.org/wiki/Ede_Kall%C3%B3s",
+   "lang": "en",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Lajos Kossuth statue",
+     "year": null,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Lajos%20Kossuth.JPG?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Lajos%20Kossuth.JPG?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Lajos_Kossuth.JPG",
+     "file": "statue of lajos kossuth.jpg"
+    },
+    {
+     "title": "Statue of Ferenc Kölcsey",
+     "year": 1939,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferenc%20K%C3%B6lcsey%20Batthany%20ter%20Budapest.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferenc%20K%C3%B6lcsey%20Batthany%20ter%20Budapest.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Ferenc_K%C3%B6lcsey_Batthany_ter_Budapest.jpg",
+     "file": "ferenc kölcsey batthany ter budapest.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Lajos%20Kossuth.JPG?width=520"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q1438676",
+   "id": "fr:Hans Jordaens III",
+   "name": "Hans Jordaens III",
+   "desc": "peintre flamand",
+   "birth": 1595,
+   "death": 1643,
+   "extract": "Hans Jordaens III, également nommé Hans III Jordaens, est un peintre et un dessinateur des Pays-Bas méridionaux, né a Delf entre 1585 et 1605 et inhumé le 15 août 1643 à Anvers.",
+   "url": "https://fr.wikipedia.org/wiki/Hans_Jordaens_III",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Crucifixion",
+     "year": 1631,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Jordaens%20%28III%29%20-%20The%20Crucifixion.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Jordaens%20%28III%29%20-%20The%20Crucifixion.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Hans_Jordaens_%28III%29_-_The_Crucifixion.jpg",
+     "file": "hans jordaens (iii) - the crucifixion.jpg"
+    },
+    {
+     "title": "Saint Martin dividing his cloak",
+     "year": 1631,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Jordaens%20%28III%29%20-%20Saint%20Martin%20dividing%20his%20cloak.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Jordaens%20%28III%29%20-%20Saint%20Martin%20dividing%20his%20cloak.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Hans_Jordaens_%28III%29_-_Saint_Martin_dividing_his_cloak.jpg",
+     "file": "hans jordaens (iii) - saint martin dividing his cloak.jpg"
+    },
+    {
+     "title": "David's meeting with Abigail",
+     "year": 1625,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Onbekend%20-%20David%20ontmoet%20Abiga%C3%AFl%20-%2077.169%20-%20Snijders%5ERockox%20House.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Onbekend%20-%20David%20ontmoet%20Abiga%C3%AFl%20-%2077.169%20-%20Snijders%5ERockox%20House.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Onbekend_-_David_ontmoet_Abiga%C3%AFl_-_77.169_-_Snijders%5ERockox_House.jpg",
+     "file": "onbekend - david ontmoet abigaïl - 77.169 - snijders^rockox house.jpg"
+    },
+    {
+     "title": "Sermon of St John the Baptist",
+     "year": 1620,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Jordaens%20%28III%29%20-%20Sermon%20of%20St%20John%20the%20Baptist%20-%20WGA11977.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Jordaens%20%28III%29%20-%20Sermon%20of%20St%20John%20the%20Baptist%20-%20WGA11977.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Hans_Jordaens_%28III%29_-_Sermon_of_St_John_the_Baptist_-_WGA11977.jpg",
+     "file": "hans jordaens (iii) - sermon of st john the baptist - wga11977.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Jordaens%20%28III%29%20-%20The%20Crucifixion.jpg?width=520"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "en:Light the Beam",
+   "name": "Light the Beam",
+   "desc": "Rallying call of the Sacramento Kings",
+   "extract": "\"Light the Beam!\" is a chant and rallying call in support of the National Basketball Association (NBA)'s Sacramento Kings. Referring to the Kings lighting a purple beam of light from Golden 1 Center following a win, the phrase originated early during the Kings' 2022–23 season. The phrase gained popularity among Kings fans, particularly due to the team's improved performance compared to prior years. The performances of point guard De'Aaron Fox and center Domantas Sabonis specifically have been associated with the chant. Finding success after the adoption of the beam, the Kings were nicknamed the \"Beam Team\" during the season.",
+   "url": "https://en.wikipedia.org/wiki/Light_the_Beam",
+   "lang": "en",
+   "thumb": null,
+   "key": "-|Light the Beam"
+  },
+  {
+   "type": "story",
+   "id": "fr:Miracle du soleil",
+   "name": "Miracle du soleil",
+   "desc": "événement lumineux survenu à Fatima en 1917 dans le cadre des apparitions mariales de Fatima",
+   "extract": "Le Miracle du soleil, ou la danse du soleil, (en portugais : O Milagre do Sol) est un phénomène céleste qui aurait été observé le 13 octobre 1917 à Fátima à midi (heure solaire, ou 13 h 45 heure légale), dans le cadre des apparitions mariales de Fátima par 40 000 à 50 000 personnes (certaines estimations donnent 70 000 personnes), pendant environ dix minutes à Cova da Iria, près de Fátima, au Portugal. La survenue d'un « miracle » (sans en préciser la nature) sur ce lieu aurait été annoncée par les pastoureaux de Fátima trois mois à l'avance. Quoique seuls des articles de presse postérieurs au 13 octobre 1917 mentionnent cette prédiction, d'autres documents, tels que plusieurs comptes-rendus d'interrogatoires de Lucie attesteraient que la fillette parlait déjà à l'avance d'un « miracle pour que tous croient » prévu pour la sixième et dernière apparition, soit au mois d'octobre. Ces documents sont apparus après la danse solaire du 13 octobre, leur caractère prophétique est donc sujet à caution. Les témoignages de l'assistance, couverts par la presse, ont donné lieu à de multiples articles de journaux durant les semaines suivantes.\nLes participants décrivent plusieurs phases successives durant lesquelles ils auraient observé le soleil sous forme « d'un disque argenté mat avec une couronne brillante », tournant dans le ciel et projetant des couleurs, (bleu, vert, orange et toutes les couleurs de l'arc-en-ciel) tant sur les nuages que sur le paysage et la foule rassemblée. Puis le soleil se serait mis à « tournoyer dans le ciel rapidement et à fondre sur la Terre pour la percuter » avant de reprendre normalement sa place dans le ciel. Cette dernière phase aurait grandement impressionné voire terrorisé la population. Pour sa part, Lucie dos Santos, présente sur les lieux, a déclaré ne pas avoir vu cette « danse du soleil ». En revanche, elle dit avoir vu la Sainte Famille à proximité du « soleil immobile ».\nDans une période de tension politique au Portugal, cet événement a entraîné une avalanche d'articles de presse (enthousiastes ou critiques) ainsi qu'un nombreux « courrier des lecteurs » qui ont été publiés durant plusieurs mois. L'Église catholique a ouvert une enquête sur les apparitions mariales à Fatima, mais, si elle a reconnu les apparitions mariales, elle n'a pas tiré de conclusion définitive sur la réalité du phénomène solaire ni sur le caractère miraculeux ou non de l'événement.\nIl a fallu attendre près de 30 ans pour que des chercheurs se penchent sur la question. L'hypothèse retenue par plusieurs scientifiques (Stanley Jaki, Carlos Fiolhais, Arthur Wirowski) est celle d'un phénomène météorologique complexe. D'autres chercheurs (Auguste Meessen, Gérard de Sède, Kevin McClure) ont émis différentes hypothèses : phénomènes solaires, hallucination collective, problème rétinien (dont rétinopathie), jusqu'à l'apparition d'un objet volant non identifié. Quoi qu'il en soit, aucune activité inhabituelle de l'astre solaire n'a été relevée par des scientifiques, et la plupart des scientifiques s'accordent sur le fait qu'il ne peut s'agir d'un phénomène astronomique.\nSi la « danse du soleil » du 13 octobre 1917 est la première à avoir été signalée par des témoins, depuis cette date, de nombreuses personnes, seules ou en groupe, ont déclaré avoir vu (ou revu) un phénomène solaire semblable, sur ce même lieu, ou non.",
+   "url": "https://fr.wikipedia.org/wiki/Miracle_du_soleil",
+   "lang": "fr",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Miracle_of_the_Sun.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "key": "-|Miracle of the Sun"
+  },
+  {
+   "type": "story",
+   "id": "en:Nasra Ali Abukar",
+   "name": "Nasra Ali Abukar",
+   "desc": "Somali track athlete",
+   "extract": "Nasra Abukar Ali (Somali: Nasra Abuukar Cali; born September 15, 2004) is a Somali university student known for her participation in the 100-meter race at the XXXI FISU World University Games in Chengdu, China, in 2023, where she came last. Her remarkably poor result and perceived lack of athleticism caused international outrage and accusations of nepotism when she was found out to have family ties with the chair of the Somali Athletics Committee.",
+   "url": "https://en.wikipedia.org/wiki/Nasra_Ali_Abukar",
+   "lang": "en",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nasra_Ali_Abukar_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "key": "-|Nasra Ali Abukar"
+  }
+ ]
+}
