@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-17",
+ "made": "2026-12-17T09:41+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://reseau-dda.org/fr/artists/carlos-kusnir",
+   "url": "https://reseau-dda.org/fr/artists/carlos-kusnir",
+   "desc": "Réseau documents d'artistes",
+   "name": "Carlos Kusnir",
+   "born": null,
+   "bornWord": null,
+   "ba": false,
+   "srcName": "Réseau documents d'artistes",
+   "note": "Réseau documents d'artistes",
+   "extract": "En synthétisant tous les enjeux formels de la peinture pour mieux les évacuer, l'œuvre de Carlos Kusnir (né en en 1947 à Buenos Aires, vit et travaille entre Paris et Marseille depuis les années 1980) échappe à la dichotomie entre figuration et abstraction, entre réalité et représentation. Mélange de fantaisie et de rigueur artistique, d'apparente maladresse et de virtuosité technique, de recul et d'infiltration de la vie quotidienne, toujours entre brutalité et délicatesse, sa peinture sort souvent du cadre conventionnel du tableau. Carlos Kusnir conçoit son œuvre comme une extension de son environnement et comme un réceptacle pour des souvenirs de ses déplacement. Il y intègre divers objets – tasseaux ou autres supports impromptus, chutes de bois, chaises, balais, rideaux, nappes ou papiers peints d'Argentine, d'Ukraine ou de République Tchèque –, accompagne ses tableaux d'éléments sonores (mots, radio...) et les « installe » à même le sol ou maintenus aux murs de façon précaire à l'aide d'équerres de bois. Un dialogue s'instaure ainsi entre les tableaux au moment même où ceux-ci, en équilibre incertain, franchissent le décor, s'extirpent du musée en laissant apparaître la fragilité de la structure (Presses du réel).",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "Vue d'exposition, Frac Paca, 2018 © Droits réservés",
+     "year": null,
+     "img": "https://reseau-dda.org/media/pages/artists/carlos-kusnir/4a6e535c17-1612811753/webkusnir2-950-2048x1560-q80.jpg",
+     "full": "https://reseau-dda.org/media/pages/artists/carlos-kusnir/4a6e535c17-1612811753/webkusnir2-950-2048x1560-q80.jpg",
+     "page": "https://reseau-dda.org/fr/artists/carlos-kusnir"
+    },
+    {
+     "title": "",
+     "cap": "Vue d'exposition, Friche Belle de mai, 2018 © Droits réservés",
+     "year": null,
+     "img": "https://reseau-dda.org/media/pages/artists/carlos-kusnir/06886b7a61-1612811753/webkusnir3-951-2048x1560-q80.jpg",
+     "full": "https://reseau-dda.org/media/pages/artists/carlos-kusnir/06886b7a61-1612811753/webkusnir3-951-2048x1560-q80.jpg",
+     "page": "https://reseau-dda.org/fr/artists/carlos-kusnir"
+    },
+    {
+     "title": "",
+     "cap": "© Droits réservés",
+     "year": null,
+     "img": "https://reseau-dda.org/media/pages/artists/carlos-kusnir/ed2a109b96-1616151616/kusnircarloskusnir-2272-2048x1560-q80.jpg",
+     "full": "https://reseau-dda.org/media/pages/artists/carlos-kusnir/ed2a109b96-1616151616/kusnircarloskusnir-2272-2048x1560-q80.jpg",
+     "page": "https://reseau-dda.org/fr/artists/carlos-kusnir"
+    },
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://reseau-dda.org/media/pages/network-events/projection-de-carlos-kusnir-je-ne-suis-pas-la-je-menleve-un-film-darmand-morin/009c5cd0a7-1663227331/c5e04af61668174cb3944eb774f111edl-19-160x120-crop-1.jpg",
+     "full": "https://reseau-dda.org/media/pages/network-events/projection-de-carlos-kusnir-je-ne-suis-pas-la-je-menleve-un-film-darmand-morin/009c5cd0a7-1663227331/c5e04af61668174cb3944eb774f111edl-19-160x120-crop-1.jpg",
+     "page": "https://reseau-dda.org/fr/artists/carlos-kusnir"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://reseau-dda.org/media/pages/artists/carlos-kusnir/4a6e535c17-1612811753/webkusnir2-950-2048x1560-q80.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q2182157",
+   "id": "fr:Dirk Roosenburg",
+   "name": "Dirk Roosenburg",
+   "desc": "architecte néerlandais",
+   "birth": 1887,
+   "death": 1962,
+   "extract": "Dirk Roosenburg, né à La Haye le 1er février 1887 et mort à La Haye le 22 octobre 1962, est un architecte néerlandais.",
+   "url": "https://fr.wikipedia.org/wiki/Dirk_Roosenburg",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Monument leger en vloot",
+     "year": 1921,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Leger%20en%20vloot%20-%20front.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Leger%20en%20vloot%20-%20front.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Leger_en_vloot_-_front.jpg",
+     "file": "leger en vloot - front.jpg"
+    },
+    {
+     "title": "Juliana van Stolberg",
+     "year": 1930,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Juliana%20van%20Stolberg%20monument.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Juliana%20van%20Stolberg%20monument.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Juliana_van_Stolberg_monument.jpg",
+     "file": "juliana van stolberg monument.jpg"
+    },
+    {
+     "title": "Dirk Roosenburg",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/1/17/Dirk_Roosenburg.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Dirk%20Roosenburg.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Dirk_Roosenburg.jpg",
+     "file": "dirk roosenburg.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Leger%20en%20vloot%20-%20front.jpg?width=520"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q7378087",
+   "id": "en:Rufus Porter (painter)",
+   "name": "Rufus Porter",
+   "desc": "American painter",
+   "birth": 1792,
+   "death": 1884,
+   "extract": "Rufus Porter (May 1, 1792 – August 13, 1884) was an American painter, inventor, and founder of Scientific American magazine.",
+   "url": "https://en.wikipedia.org/wiki/Rufus_Porter_(painter)",
+   "lang": "en",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Boston Harbor",
+     "year": 1824,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Rufus%20Porter%20-%20Boston%20Harbor%20-%202007.385%20-%20Museum%20of%20Fine%20Arts.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Rufus%20Porter%20-%20Boston%20Harbor%20-%202007.385%20-%20Museum%20of%20Fine%20Arts.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Rufus_Porter_-_Boston_Harbor_-_2007.385_-_Museum_of_Fine_Arts.jpg",
+     "file": "rufus porter - boston harbor - 2007.385 - museum of fine arts.jpg"
+    },
+    {
+     "title": "Rufus Porter mural - Kent House, Lyme, New Hampshire",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Rufus_Porter_mural_-_Kent_House%2C_Lyme%2C_New_Hampshire.jpg/960px-Rufus_Porter_mural_-_Kent_House%2C_Lyme%2C_New_Hampshire.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/Rufus%20Porter%20mural%20-%20Kent%20House%2C%20Lyme%2C%20New%20Hampshire.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Rufus_Porter_mural_-_Kent_House,_Lyme,_New_Hampshire.jpg",
+     "file": "rufus porter mural - kent house, lyme, new hampshire.jpg"
+    },
+    {
+     "title": "Rufus Porter",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Rufus_Porter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/Rufus%20Porter.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Rufus_Porter.jpg",
+     "file": "rufus porter.jpg"
+    },
+    {
+     "title": "1849 ad for Rufus Porter's New-York-to-California transport",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/1849_ad_for_Rufus_Porter%27s_New-York-to-California_transport.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/1849%20ad%20for%20Rufus%20Porter%27s%20New-York-to-California%20transport.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:1849_ad_for_Rufus_Porter%27s_New-York-to-California_transport.jpg",
+     "file": "1849 ad for rufus porter's new-york-to-california transport.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Rufus%20Porter%20-%20Boston%20Harbor%20-%202007.385%20-%20Museum%20of%20Fine%20Arts.jpg?width=520"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "fr:Union européenne",
+   "name": "Union européenne",
+   "desc": "union politico-économique sui generis d'États européens",
+   "extract": "L'Union européenne (UE) est une union politico-économique sui generis d'États européens (au nombre de vingt-sept depuis 2020), qui lui délèguent ou transmettent sans limite de temps, par traité, l'exercice de certaines de leurs compétences souveraines, afin qu'elles soient régies par des organes communautaires. Dotée de la personnalité juridique, l'Union européenne repose sur un ensemble d'institutions et une administration stables, et dispose d'une incarnation par certaines figures politiques et institutionnelles permanentes : présidents du Conseil, de la Commission, de la Cour de justice et du Parlement européens. Elle s'étend sur un territoire de 4,2 millions de kilomètres carrés, est peuplée de plus de 449 millions d'habitants et est la deuxième puissance économique mondiale par son PIB nominal derrière les États-Unis. L'Union européenne est régie par le traité de Maastricht (TUE) et le traité de Rome (TFUE), dans leur version actuelle, depuis le 1er décembre 2009 et l'entrée en vigueur du traité de Lisbonne. Sa structure institutionnelle est pour moitié supranationale et pour moitié intergouvernementale : le Parlement européen est élu au suffrage universel direct, tandis que le Conseil européen est composé des chefs d'État et de gouvernement démocratiquement élus des pays membres, et que le Conseil de l'Union européenne (informellement le « Conseil » ou « Conseil des ministres ») réunit leurs ministres. Le président de la Commission européenne est pour sa part élu par le Parlement sur proposition du Conseil européen. Le président du Conseil européen est élu depuis 2009 par l'ensemble des chefs des exécutifs nationaux, devenant de facto une figure supranationale et autonome permanente placée à la tête d'une institution intergouvernementale. La Cour de justice de l'Union européenne est chargée de veiller à l'application du droit de l'Union européenne.\nLa déclaration du 9 mai 1950 de Robert Schuman, alors ministre français des Affaires étrangères, est considérée comme le texte fondateur de la construction européenne. Sous l'impulsion de personnalités politiques surnommées les « pères de l'Europe », comme Konrad Adenauer, Jean Monnet et Alcide De Gasperi, six États créent en 1951 la Communauté européenne du charbon et de l'acier (CECA). Après l'échec d'une Communauté européenne de défense en 1954, une Communauté économique européenne (CEE) est instaurée en 1957 par le traité de Rome. La coopération économique est approfondie par l'Acte unique européen en 1986. En 1992, le traité de Maastricht prend la suite de l'Acte unique et institue une union politique qui prend le nom d'Union européenne et qui prévoit la création d'une union économique et monétaire dotée d'une monnaie unique, l'euro (€). Instituée en 1999, la zone euro compte vingt-et-un États membres en 2026. De nouvelles réformes institutionnelles sont introduites en 1997 et en 2001. À la suite de l'échec d'un projet de constitution européenne après le refus par référendum des peuples français et néerlandais, les institutions sont à nouveau réformées en 2009 par le traité de Lisbonne pour y intégrer certaines mesures prévues par ce projet de constitution, à l'exclusion de ses éléments les plus fédéraux.\nDepuis la formation de la CEE, le nombre d'États membres est passé de 6 à 27, avec un pic à 28 avant le Brexit. Les membres fondateurs de la Communauté économique européenne, en 1957, sont l'Allemagne, la Belgique, la France, l'Italie, le Luxembourg et les Pays-Bas. Ils sont rejoints en 1973 par trois membres de l'Association européenne de libre-échange : le Danemark, l'Irlande et le Royaume-Uni. L'Union s'élargit vers le sud avec d'abord l'adhésion de la Grèce en 1981, puis celle de l'Espagne et du Portugal en 1986. Entre-temps, en 1985, le Groenland a décidé de se retirer en ratifiant le traité sur le Groenland et a désormais le statut de pays et territoire d'outre-mer associé. Avec la fin de la guerre froide, la partie orientale de l'Allemagne rejoint la Communauté économique européenne en 1990. L'Union européenne intègre en 1995 des États neutres : l'Autriche, la Finlande et la Suède. En 2004, dix nouveaux États, en majorité issus du bloc de l'Est, s'ajoutent aux quinze déjà membres : Chypre, l'Estonie, la Hongrie, la Lettonie, la Lituanie, Malte, la Pologne, la Slovaquie, la Slovénie et la Tchéquie. Deux États supplémentaires, la Bulgarie et la Roumanie, complètent en 2007 ce cinquième élargissement. En 2013, la Croatie devient le 28e membre de l'Union. Enfin, en 2020, le Royaume-Uni quitte l'Union à la suite d'un référendum des citoyens britanniques.\nEn raison de sa « contribution à la promotion de la paix, la réconciliation, la démocratie et les droits de l'Homme en Europe », l'Union européenne a reçu, le 12 octobre 2012, le prix Nobel de la paix.\nÀ la suite de la guerre en Ukraine (février 2022), les perspectives d'élargissement de l'Union vers les pays des Balkans occidentaux, l'Ukraine, la Moldavie et la Géorgie sont relancées. En revanche, les négociations d'adhésion de la Turquie restent gelées.",
+   "url": "https://fr.wikipedia.org/wiki/Union_europ%C3%A9enne",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/960px-Flag_of_Europe.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|European Union"
+  },
+  {
+   "type": "story",
+   "id": "fr:Match de football RFA – Autriche (1982)",
+   "name": "Match de football RFA – Autriche (1982)",
+   "desc": "match opposant la RFA à l'Autriche",
+   "extract": "Le match de football RFA contre Autriche a eu lieu le 25 juin 1982 à Gijón en Espagne pendant la coupe du monde 1982. Appelé en France le « match de la honte », il est connu en allemand sous le nom de « Nichtangriffspakt von Gijón » (le pacte de non-agression de Gijón) ou « Schande von Gijón » (la honte de Gijón).\nC'est un match du premier tour opposant deux équipes du groupe 2. Il a été surnommé le match de la honte car son résultat a été mis en cause par de nombreux observateurs, certains dénonçant un accord passé entre les deux équipes pour pouvoir toutes deux se qualifier pour le second tour de la Coupe du monde au détriment de l'équipe d'Algérie.",
+   "url": "https://fr.wikipedia.org/wiki/Match_de_football_RFA_%E2%80%93_Autriche_(1982)",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Interior_de_El_Molin%C3%B3n.JPG/960px-Interior_de_El_Molin%C3%B3n.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Disgrace of Gijón"
+  },
+  {
+   "type": "story",
+   "id": "fr:Terre de la Reine-Maud",
+   "name": "Terre de la Reine-Maud",
+   "desc": "partie de l'Antarctique, revendiqué par la Norvège",
+   "extract": "La terre de la Reine-Maud (en norvégien : Dronning Maud Land) est la région de l'Antarctique se trouvant entre le glacier de Stancomb-Wills, à 20° Ouest, et le glacier de Shinnan, à 45° Est. Le territoire a une superficie d'approximativement 2 500 000 km2 et la majorité de celle-ci est couverte par la calotte glaciaire. Le territoire est revendiqué par la Norvège.",
+   "url": "https://fr.wikipedia.org/wiki/Terre_de_la_Reine-Maud",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/960px-Flag_of_Norway.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Queen Maud Land"
+  }
+ ]
+}
