@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-19",
+ "made": "2026-12-19T09:16+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://www.bredinpratfoundation.org/artiste/pierre-buraglio/",
+   "url": "https://www.bredinpratfoundation.org/artiste/pierre-buraglio/",
+   "desc": "Fonds de dotation Bredin Prat",
+   "name": "Pierre Buraglio",
+   "born": null,
+   "bornWord": null,
+   "ba": true,
+   "srcName": "Fonds de dotation Bredin Prat",
+   "note": "Fonds de dotation Bredin Prat",
+   "extract": "Teinté d’abstraction et de figuration, le travail de Buraglio explore l’interdisciplinarité, ainsi que les liens entre forme et sens dans l’esthétique contemporaine.\nSes premiers ‘Recouvrements’ sont composés de superpositions de papiers collés. S’ensuivent les premiers ‘Agrafages’, lesquels confèrent à l’art de Buraglio tout son caractère mécanique. Désireux de créer une image constituée de multiples strates, l’artiste alterne alors la vivacité des couleurs avec des teintes plus neutres, dans un rythme saccadé, puis utilise des objets de récupération tels des châssis de fenêtres ou des emballages de Gauloises.\nFormé à l’École des beaux-arts de Paris, dans l’atelier de Roger Chastel, le peintre côtoie très tôt Bioulès et Viallat. Membre du Salon de la jeune peinture dès 1961 Des expositions monographiques ont eu lieu au centre d’art le LAIT en 1989, au musée d’art contemporain de Bordeaux en 1999, ou au musée Zadkine en 2003. Pierre Buraglio est également exposé au centre Pompidou dans le cadre de ‘Traces du Sacré’ en 2008.",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://www.bredinpratfoundation.org/wp-content/uploads/2018/02/Portrait-Pierre-Buraglio.jpg",
+     "full": "https://www.bredinpratfoundation.org/wp-content/uploads/2018/02/Portrait-Pierre-Buraglio.jpg",
+     "page": "https://www.bredinpratfoundation.org/artiste/pierre-buraglio/"
+    },
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://www.bredinpratfoundation.org/wp-content/uploads/2018/02/Pierre-BURAGLIO-De-la-porte-fenetre-a-Collioure-1998-1-150x150.jpg",
+     "full": "https://www.bredinpratfoundation.org/wp-content/uploads/2018/02/Pierre-BURAGLIO-De-la-porte-fenetre-a-Collioure-1998-1-150x150.jpg",
+     "page": "https://www.bredinpratfoundation.org/artiste/pierre-buraglio/"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://www.bredinpratfoundation.org/wp-content/uploads/2018/02/Portrait-Pierre-Buraglio.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q1891679",
+   "id": "en:Manuel Ramírez (guitar maker)",
+   "name": "Manuel Ramírez",
+   "desc": "Spanish guitar maker",
+   "birth": 1864,
+   "death": 1916,
+   "extract": "Manuel Ramírez (1864 - 25 February 1916) was a Spanish luthier.",
+   "url": "https://en.wikipedia.org/wiki/Manuel_Ram%C3%ADrez_(guitar_maker)",
+   "lang": "en",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Guitar",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Guitar_MET_DP337742.jpg/960px-Guitar_MET_DP337742.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/Guitar%20MET%20DP337742.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Guitar_MET_DP337742.jpg",
+     "file": "guitar met dp337742.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Guitar_MET_DP337742.jpg/960px-Guitar_MET_DP337742.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q3080919",
+   "id": "fr:Francesco Boschi",
+   "name": "Francesco Boschi",
+   "desc": "peintre italien",
+   "birth": 1619,
+   "death": 1675,
+   "extract": "Francesco Boschi (Florence, 1619 - 1675) est un peintre italien baroque du XVIIe siècle, qui fut actif à Florence.",
+   "url": "https://fr.wikipedia.org/wiki/Francesco_Boschi",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Peintre",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Peintre.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Peintre.png?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Peintre.png",
+     "file": "peintre.png"
+    },
+    {
+     "title": "Mona Lisa detail eyes",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mona_Lisa_detail_eyes.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Mona%20Lisa%20detail%20eyes.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_detail_eyes.jpg",
+     "file": "mona lisa detail eyes.jpg"
+    },
+    {
+     "title": "LouisXIV",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/LouisXIV.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/LouisXIV.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:LouisXIV.jpg",
+     "file": "louisxiv.jpg"
+    },
+    {
+     "title": "Francesco boschi, adorazione di angeli",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Francesco_boschi%2C_adorazione_di_angeli.jpg/960px-Francesco_boschi%2C_adorazione_di_angeli.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Francesco%20boschi%2C%20adorazione%20di%20angeli.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Francesco_boschi,_adorazione_di_angeli.jpg",
+     "file": "francesco boschi, adorazione di angeli.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Peintre.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "en:Gresham cat hostage taking incident",
+   "name": "Gresham cat hostage taking incident",
+   "desc": "1994 hostage taking incident in Oregon, U.S.",
+   "extract": "On August 21, 1994, a 28-year-old woman named Janet Marilyn Smith took her own pet Siamese cat hostage in a Fred Meyer store in Gresham, Oregon, United States.\nOnce officers from the Gresham Police Department arrived on the scene, Smith approached them while brandishing a kitchen knife. In reaction, one officer fatally shot her. The cat could not be found immediately after the incident but was later located hiding in the store. It was the first fatal shooting by Gresham police in ten years.",
+   "url": "https://en.wikipedia.org/wiki/Gresham_cat_hostage_taking_incident",
+   "lang": "en",
+   "thumb": null,
+   "key": "-|Gresham cat hostage taking incident"
+  },
+  {
+   "type": "story",
+   "id": "fr:Frank Bunker Gilbreth",
+   "name": "Frank Bunker Gilbreth",
+   "desc": "ingénieur états-unien en organisation du travail",
+   "extract": "Frank Bunker Gilbreth, Sr., né le 7 juillet 1868 et mort le 14 juin 1924, est un ingénieur américain, considéré comme l'un des premiers adeptes du taylorisme et un pionnier des time and motion studies.\nIl est surtout connu grâce aux romans autobiographiques écrit par deux de nombreux ses enfants, Ernestine et Frank Gilbreth : Treize à la douzaine (1948) et Six filles à marier (1951)",
+   "url": "https://fr.wikipedia.org/wiki/Frank_Bunker_Gilbreth",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Frank_Bunker_Gilbreth_ca1916.jpg/960px-Frank_Bunker_Gilbreth_ca1916.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Frank Bunker Gilbreth"
+  },
+  {
+   "type": "story",
+   "id": "fr:Charles Mingus",
+   "name": "Charles Mingus",
+   "desc": "musicien américain",
+   "extract": "Charles Mingus, Jr., né le 22 avril 1922 à Nogales (Arizona) et mort le 5 janvier 1979 à Cuernavaca (Mexique), est un contrebassiste, pianiste, tromboniste, violoncelliste et compositeur de jazz américain. Surnommé « Charlie », appellation qu'il rejetait, il était également connu pour son engagement antiraciste.",
+   "url": "https://fr.wikipedia.org/wiki/Charles_Mingus",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Charles_Mingus_1976.jpg/960px-Charles_Mingus_1976.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Charles Mingus"
+  }
+ ]
+}
