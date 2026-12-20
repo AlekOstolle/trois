@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-20",
+ "made": "2026-12-20T09:32+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://beauxartsparis.fr/fr/Oeuvre/rose-ras-prix-des-fondations-2026",
+   "url": "https://beauxartsparis.fr/fr/Oeuvre/rose-ras-prix-des-fondations-2026",
+   "desc": "Prix de peinture Rose Taupin - Dora Bianka, Prix des Fondations 2026",
+   "name": "Rose Ras",
+   "born": null,
+   "bornWord": null,
+   "ba": true,
+   "srcName": "Beaux-Arts de Paris",
+   "note": "Prix de peinture Rose Taupin - Dora Bianka, Prix des Fondations 2026",
+   "extract": "Ma pratique s’articule autour d’un véritable corps-à-corps avec le bois, que je considère autant comme une surface pour peindre que pour sculpter.Mes recherches naissent d’une réflexion sur les perturbations paysagères, climatiques et superficielles. J’envisage ces mutations non pas comme un simple spectacle, mais comme une condition qui reconfigure profondément nos modes d’existence. Pour traduire la puissance de ces forces telluriques, je dépasse le geste de peindre : je troue, incise, taille, colle, et défonce mes panneaux à l’affleureuse. Ce processus engage tout mon corps dans un mouvement circulaire, laissant sur le bois la trace d’une force vécue.\nPar la superposition et la soustraction et l’intervention de la couleur, mes pièces explorent des états de rupture où la matière enregistre l’impact du geste. Je fais apparaître une géographie irréelle de reliefs, naviguant entre contrôle et instabilité. J’aime également ajouter des chutes d’anciennes pièces qui prolongent leur histoire dans une nouvelle composition, ou en dissimulant des éléments à l’arrière des panneaux.\nL’effort, la répétition et l’engagement physique modifient mon énergie à l’instant même où la pièce se construit. Au-delà des transformations de la matière, chaque peinture que je nomme aussi comme des bas-relief, conserve ainsi les variations de mon état émotionnel, devenant le témoin d’une rencontre entre une intensité intérieure et les conditions propres à chaque jour de travail.",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "Setsubun, techniques mixtes sur bois, 151,5 x 198 cm (2025)",
+     "year": null,
+     "img": "https://beauxartsparis.fr/sites/default/files/2026-06/Rose-ras.jpg",
+     "full": "https://beauxartsparis.fr/sites/default/files/2026-06/Rose-ras.jpg",
+     "page": "https://beauxartsparis.fr/fr/Oeuvre/rose-ras-prix-des-fondations-2026"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://beauxartsparis.fr/sites/default/files/2026-06/Rose-ras.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q9616390",
+   "id": "en:Marie Nivouliès de Pierrefort",
+   "name": "Marie Nivouliès de Pierrefort",
+   "desc": "French-Brazilian impressionist painter (1879-1968",
+   "birth": 1879,
+   "death": 1968,
+   "extract": "Marie Anne Alphonsine Nivouliès de Pierrefort (January 6, 1879 – December 24, 1968) was a French impressionist painter. She spent most of the last thirty years of her life living and painting in Brazil. \nMarie Nivouliès de Pierrefort was born on January 6, 1879, in Toulon. She was educated at the Ursuline Convent in Chavagne and won a scholarship to study at the École des Beaux-Arts in Paris, where she studied under Ferdinand Humbert. She received another scholarship which allowed her to travel to and paint in Tunis.\nNivoulies exhibited at the Salon des Indépendants beginning in 1907 and the Salon de la Société Nationale des Beaux-Arts beginning in 1910. Among her works is a depiction of a scene from L'Arlésienne by Georges Bizet which hangs in the foyer of the Toulon Opera.\nIn 1911, she married musician Paul Ternisien, a student of César Franck. They had a son who died at the age of seven.\nIn 1923, the couple asked Le Corbusier to design a house for them on a small triangular piece of land in Boulogne-sur-Seine. It was constructed by an experienced contractor and resulted in a decade of acrimonious lawsuits and letters. The Ternisiens went bankrupt and the house was demolished in 1935.\nIn 1938 the couple moved Paquetá Island in Rio de Janeiro. Paul Ternisien died in 1944 and, after returning to France from 1950 to 1959, she lived the rest of her life in Brazil She painted landscapes and seascapes of Brazil, exhibiting her work at the Museu Nacional de Belas Artes in 1946 and 1956 as well as a number of group exhibitions. After her death in 1968, her student Sergio Telles exhibited and promoted her work.",
+   "url": "https://en.wikipedia.org/wiki/Marie_Nivouli%C3%A8s_de_Pierrefort",
+   "lang": "en",
+   "artsy": "marie-anne-nivoulies-de-pierrefort",
+   "works": [
+    {
+     "title": "Nivoulies de Pierrefort self-portrait",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Nivoulies_de_Pierrefort_self-portrait.jpg/960px-Nivoulies_de_Pierrefort_self-portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/Nivoulies%20de%20Pierrefort%20self-portrait.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Nivoulies_de_Pierrefort_self-portrait.jpg",
+     "file": "nivoulies de pierrefort self-portrait.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Nivoulies_de_Pierrefort_self-portrait.jpg/960px-Nivoulies_de_Pierrefort_self-portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q5078450",
+   "id": "fr:Charles Grignion",
+   "name": "Charles Grignion",
+   "desc": "dessinateur et graveur britannique",
+   "birth": 1717,
+   "death": 1810,
+   "extract": "Charles Grignion (Londres, 1717 — id., 1810) est un dessinateur et graveur britannique.",
+   "url": "https://fr.wikipedia.org/wiki/Charles_Grignion",
+   "lang": "fr",
+   "artsy": "charles-grignion-the-elder",
+   "works": [
+    {
+     "title": "The Church of St. Helens and Leather-Sellers Hall with the Cornhill Military Association",
+     "year": 1799,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Grignion%20the%20Elder%20-%20The%20Church%20of%20St%20Helens%20and%20Leather-Sellers%20Hall%20with%20the%20Cornhill%20Military%20Association%20-%20B1977.14.16919%20-%20Yale%20Center%20for%20British%20Art.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Grignion%20the%20Elder%20-%20The%20Church%20of%20St%20Helens%20and%20Leather-Sellers%20Hall%20with%20the%20Cornhill%20Military%20Association%20-%20B1977.14.16919%20-%20Yale%20Center%20for%20British%20Art.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Charles_Grignion_the_Elder_-_The_Church_of_St_Helens_and_Leather-Sellers_Hall_with_the_Cornhill_Military_Association_-_B1977.14.16919_-_Yale_Center_for_British_Art.jpg",
+     "file": "charles grignion the elder - the church of st helens and leather-sellers hall with the cornhill military association - b1977.14.16919 - yale center for british art.jpg"
+    },
+    {
+     "title": "Title Sheet for a Series of Views of Middlesex Villages dedicated to W. Pultney by J. Rocque",
+     "year": null,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Grignion%20the%20Elder%20-%20Title%20Sheet%20for%20a%20Series%20of%20Views%20of%20Middlesex%20Villages%20dedicated%20to%20W%20Pultney%20by%20J%20Rocque%20-%20B1977.14.16613%20-%20Yale%20Center%20for%20British%20Art.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Grignion%20the%20Elder%20-%20Title%20Sheet%20for%20a%20Series%20of%20Views%20of%20Middlesex%20Villages%20dedicated%20to%20W%20Pultney%20by%20J%20Rocque%20-%20B1977.14.16613%20-%20Yale%20Center%20for%20British%20Art.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Charles_Grignion_the_Elder_-_Title_Sheet_for_a_Series_of_Views_of_Middlesex_Villages_dedicated_to_W_Pultney_by_J_Rocque_-_B1977.14.16613_-_Yale_Center_for_British_Art.jpg",
+     "file": "charles grignion the elder - title sheet for a series of views of middlesex villages dedicated to w pultney by j rocque - b1977.14.16613 - yale center for british art.jpg"
+    },
+    {
+     "title": "Sir Watkin Williams Wynne Bart",
+     "year": 1730,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Sir%20Watkin%20Williams%20Wynne%20Bart%20%284671076%29.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Sir%20Watkin%20Williams%20Wynne%20Bart%20%284671076%29.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Watkin_Williams_Wynne_Bart_%284671076%29.jpg",
+     "file": "portrait of sir watkin williams wynne bart (4671076).jpg"
+    },
+    {
+     "title": "Anne Boleyn",
+     "year": 1757,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Anne%20Bolen%20%284672789%29.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Anne%20Bolen%20%284672789%29.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Anne_Bolen_%284672789%29.jpg",
+     "file": "portrait of anne bolen (4672789).jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Grignion%20the%20Elder%20-%20The%20Church%20of%20St%20Helens%20and%20Leather-Sellers%20Hall%20with%20the%20Cornhill%20Military%20Association%20-%20B1977.14.16919%20-%20Yale%20Center%20for%20British%20Art.jpg?width=520"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "en:Archaeology, Anthropology, and Interstellar Communication",
+   "name": "Archaeology, Anthropology, and Interstellar Communication",
+   "desc": "2014 essay collection",
+   "extract": "Archaeology, Anthropology, and Interstellar Communication is a 2014 collection of essays edited by Douglas Vakoch and published by NASA. The book is focused on the role that the humanities and social sciences, in particular anthropology and archaeology, play in the search for extraterrestrial intelligence (SETI). The seventeen essays are gathered into four sections, which respectively explore the history of SETI as a field; archaeological comparisons for human-alien communication, such as the difficulties of translating ancient languages; the inferential gap between humans and aliens, and the consequences this would have for communication and trade; and the potential nature of alien intelligences.\nOriginally scheduled for publication in June 2014, a PDF of Archaeology, Anthropology, and Interstellar Communication was accidentally released a month before the intended date and reviewed by Gizmodo. The positive response to the review inspired NASA to bring forward its release as an e-book, making it available on their website from May of that year.\nThe book gained widespread media coverage upon release. As well as receiving generally positive reviews, it was at the center of controversy regarding misinterpretation of one of its essays. A quote about ancient terrestrial stone carvings, rhetorically stating that they \"might have been made by aliens\" for all that they were understood by modern anthropologists, was misreported by publications such as TheBlaze, The Huffington Post, and Artnet.",
+   "url": "https://en.wikipedia.org/wiki/Archaeology,_Anthropology,_and_Interstellar_Communication",
+   "lang": "en",
+   "thumb": "https://upload.wikimedia.org/wikipedia/en/a/a3/Archaeology%2C_Anthropology%2C_and_Interstellar_Communication.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "key": "-|Archaeology, Anthropology, and Interstellar Communication"
+  },
+  {
+   "type": "story",
+   "id": "en:Pseudo-mythology",
+   "name": "Pseudo-mythology",
+   "desc": "Improperly sourced or non-historical myths",
+   "extract": "Pseudo-mythology (Russian: кабинетная мифология or kabinetnaya mifologiya, \"office mythology\", literally \"cabinet mythology\") are myths and deities which are not properly attested in traditional mythology and folklore or whose existence is doubtful or disproved. It may be created by researchers who liberally interpret scarce sources. \nPseudo-mythology should not be confused with the term \"false mythology\" in the derogatory meaning of \"false beliefs\" or \"false/fabricated stories\". The term is also not applicable to mythological elements in literary works invented for artistic reasons.\nPhilosopher Vincent Descombes maintains that \"a myth is what is told as a myth and what is transmitted as a myth\". Therefore, in his opinion, the correct term would be \"poor mythology\" or \"insipid mythology\", rather than \"pseudo-mythology\".",
+   "url": "https://en.wikipedia.org/wiki/Pseudo-mythology",
+   "lang": "en",
+   "thumb": null,
+   "key": "-|Pseudo-mythology"
+  },
+  {
+   "type": "story",
+   "id": "fr:Coup d'État de 1987 au Burkina Faso",
+   "name": "Coup d'État de 1987 au Burkina Faso",
+   "desc": "coup d'État par lequel Blaise Compaoré est arrivé au pouvoir",
+   "extract": "Le coup d'État de 1987 au Burkina Faso ou assassinat de Thomas Sankara, est un coup d'État militaire sanglant au Burkina Faso, survenu le 15 octobre 1987. Le coup d'État a été organisée par le capitaine Blaise Compaoré contre le président historique socialiste Thomas Sankara, son ancien ami et associé pendant la tentative de coup d'État de 1983.",
+   "url": "https://fr.wikipedia.org/wiki/Coup_d%27%C3%89tat_de_1987_au_Burkina_Faso",
+   "lang": "fr",
+   "thumb": null,
+   "key": "-|1987 Burkina Faso coup d'état"
+  }
+ ]
+}
