@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-22",
+ "made": "2026-12-22T10:19+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://reseau-dda.org/fr/artists/camille-bondon",
+   "url": "https://reseau-dda.org/fr/artists/camille-bondon",
+   "desc": "Réseau documents d'artistes",
+   "name": "Camille Bondon",
+   "born": null,
+   "bornWord": null,
+   "ba": false,
+   "srcName": "Réseau documents d'artistes",
+   "note": "Réseau documents d'artistes",
+   "extract": "Camille Bondon est plasticienne et collectionne les paroles, les gestes, les rêves de ceux et celles qu’elle croise. Elle aime parler du temps des autres, des plaisirs quotidiens ou des phrases qui font du bien ; de ce qui reste d’un repas partagé, de ce à quoi on aimerait que le futur ressemble, de ce qui se cache dans les drapés. Elle embarque dans ses aventures tout un tas de gens, d’ami.es, de complices, d’inconnu.es ; le temps d’une manifestation, d’un défilé, d’un banquet, d’une danse ; sur les pages d’un livre, au détour d’une phrase, dans les plis d’une nappe ou sur de grandes banderoles.",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "La Grande Danse Scénographie, fêtes du 13 avril à Rennes, 2023 Photos: Camille Bondon",
+     "year": null,
+     "img": "https://reseau-dda.org/media/pages/artists/camille-bondon/069a57a610-1687261857/1-la-grande-danserennes2023camille-bondon0008couv-5198-2048x1560-q80.jpg",
+     "full": "https://reseau-dda.org/media/pages/artists/camille-bondon/069a57a610-1687261857/1-la-grande-danserennes2023camille-bondon0008couv-5198-2048x1560-q80.jpg",
+     "page": "https://reseau-dda.org/fr/artists/camille-bondon"
+    },
+    {
+     "title": "",
+     "cap": "La Grande Danse Scénographie, fêtes du 13 avril à Rennes, 2023 Photo : Thomas Girault",
+     "year": null,
+     "img": "https://reseau-dda.org/media/pages/artists/camille-bondon/845e50ea51-1687261890/3-la-grande-danserennes2023camille-bondon47-5199-2048x1560-q80.jpg",
+     "full": "https://reseau-dda.org/media/pages/artists/camille-bondon/845e50ea51-1687261890/3-la-grande-danserennes2023camille-bondon47-5199-2048x1560-q80.jpg",
+     "page": "https://reseau-dda.org/fr/artists/camille-bondon"
+    },
+    {
+     "title": "",
+     "cap": "SIXT SUR AFF 2047 52 affiches 91 x 129 cm, encre de chine sur papier fluo, création collective avec les élèves de l’école Michel Serrault de Sixt sur Aff, 2021 Photo : Camille Bondon",
+     "year": null,
+     "img": "https://reseau-dda.org/media/pages/artists/camille-bondon/98d447bb28-1687261962/sixt-sur-aff-2047camille-bondon4-5200-2048x1560-q80.jpg",
+     "full": "https://reseau-dda.org/media/pages/artists/camille-bondon/98d447bb28-1687261962/sixt-sur-aff-2047camille-bondon4-5200-2048x1560-q80.jpg",
+     "page": "https://reseau-dda.org/fr/artists/camille-bondon"
+    },
+    {
+     "title": "",
+     "cap": "LES NAPPES Collection de dix nappes, broderie, teintures végétales, feutres, cyanotype, peinture sur coton, 135 x 290 cm, 2021 Photo : Estelle Chaigne",
+     "year": null,
+     "img": "https://reseau-dda.org/media/pages/artists/camille-bondon/556b799f34-1687340502/le-programme-du-futur-camille-bondon-2-1800x1350-q80-5202-2048x1560-q80.jpg",
+     "full": "https://reseau-dda.org/media/pages/artists/camille-bondon/556b799f34-1687340502/le-programme-du-futur-camille-bondon-2-1800x1350-q80-5202-2048x1560-q80.jpg",
+     "page": "https://reseau-dda.org/fr/artists/camille-bondon"
+    },
+    {
+     "title": "",
+     "cap": "LES NAPPES Collection de dix nappes, broderie, teintures végétales, feutres, cyanotype, peinture sur coton, 135 x 290 cm, 2021 © Droits réservés",
+     "year": null,
+     "img": "https://reseau-dda.org/media/pages/artists/camille-bondon/61c56d8447-1687340753/les-nappees-camille-bondon-1-2400x1800-q80-5203-2048x1560-q80.jpg",
+     "full": "https://reseau-dda.org/media/pages/artists/camille-bondon/61c56d8447-1687340753/les-nappees-camille-bondon-1-2400x1800-q80-5203-2048x1560-q80.jpg",
+     "page": "https://reseau-dda.org/fr/artists/camille-bondon"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://reseau-dda.org/media/pages/artists/camille-bondon/069a57a610-1687261857/1-la-grande-danserennes2023camille-bondon0008couv-5198-2048x1560-q80.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q537652",
+   "id": "fr:Antoni Clavé",
+   "name": "Antoni Clavé",
+   "desc": "peintre, graveur et sculpteur catalan",
+   "birth": 1913,
+   "death": 2005,
+   "extract": "Antoni Clavé, né le 5 avril 1913 à Barcelone (Espagne) et mort le 31 août 2005 à Saint-Tropez (Var), est un peintre, graveur et sculpteur espagnol.",
+   "url": "https://fr.wikipedia.org/wiki/Antoni_Clav%C3%A9",
+   "lang": "fr",
+   "artsy": "antoni-clave",
+   "works": [
+    {
+     "title": "Les guerriers aux points cardinels",
+     "year": null,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20guerriers%20aux%20points%20cardinels%20-%20Antonio%20Clav%C3%A9%20-%20Madrid%20airport.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20guerriers%20aux%20points%20cardinels%20-%20Antonio%20Clav%C3%A9%20-%20Madrid%20airport.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Les_guerriers_aux_points_cardinels_-_Antonio_Clav%C3%A9_-_Madrid_airport.jpg",
+     "file": "les guerriers aux points cardinels - antonio clavé - madrid airport.jpg"
+    },
+    {
+     "title": "Velázquez - de Breda o Las Lanzas (Museo del Prado, 1634-35)",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Vel%C3%A1zquez_-_de_Breda_o_Las_Lanzas_%28Museo_del_Prado%2C_1634-35%29.jpg/960px-Vel%C3%A1zquez_-_de_Breda_o_Las_Lanzas_%28Museo_del_Prado%2C_1634-35%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Vel%C3%A1zquez%20-%20de%20Breda%20o%20Las%20Lanzas%20%28Museo%20del%20Prado%2C%201634-35%29.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_de_Breda_o_Las_Lanzas_(Museo_del_Prado,_1634-35).jpg",
+     "file": "velázquez - de breda o las lanzas (museo del prado, 1634-35).jpg"
+    },
+    {
+     "title": "Stevan Kragujevic, francuski pisac Jean Cassou u Beogradu, 12. februara 1963",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Stevan_Kragujevic%2C_francuski_pisac_Jean_Cassou_u_Beogradu%2C_12._februara_1963.jpg/960px-Stevan_Kragujevic%2C_francuski_pisac_Jean_Cassou_u_Beogradu%2C_12._februara_1963.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Stevan%20Kragujevic%2C%20francuski%20pisac%20Jean%20Cassou%20u%20Beogradu%2C%2012.%20februara%201963.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Stevan_Kragujevic,_francuski_pisac_Jean_Cassou_u_Beogradu,_12._februara_1963.jpg",
+     "file": "stevan kragujevic, francuski pisac jean cassou u beogradu, 12. februara 1963.jpg"
+    },
+    {
+     "title": "Stahly",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Stahly.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Stahly.png?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Stahly.png",
+     "file": "stahly.png"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20guerriers%20aux%20points%20cardinels%20-%20Antonio%20Clav%C3%A9%20-%20Madrid%20airport.jpg?width=520"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q1930132",
+   "id": "fr:Michaelina Wautier",
+   "name": "Michaelina Wautier",
+   "desc": "",
+   "birth": 1604,
+   "death": 1689,
+   "extract": "Michaelina Wautier ou Woutiers (Mons, 1614- Bruxelles, 1er novembre 1689) est une artiste peintre baroque des Pays-Bas du Sud au XVIIe siècle. Longtemps ignorée, elle n'a obtenu une reconnaissance qu'à partir des années 2010.",
+   "url": "https://fr.wikipedia.org/wiki/Michaelina_Wautier",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Saint John the Evangelist",
+     "year": 1650,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Wautier-evangelist.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Wautier-evangelist.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Wautier-evangelist.jpg",
+     "file": "wautier-evangelist.jpg"
+    },
+    {
+     "title": "Le Mariage mystique de sainte Catherine d'Alexandrie",
+     "year": 1649,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Michaelina%20wautier-desposorios%20m%C3%ADsticos.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Michaelina%20wautier-desposorios%20m%C3%ADsticos.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Michaelina_wautier-desposorios_m%C3%ADsticos.jpg",
+     "file": "michaelina wautier-desposorios místicos.jpg"
+    },
+    {
+     "title": "Two boys blowing bubbles",
+     "year": 1640,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20van%20Oost%20%28I%29%20-%20Two%20boys%20blowing%20bubbles.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20van%20Oost%20%28I%29%20-%20Two%20boys%20blowing%20bubbles.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Jacob_van_Oost_%28I%29_-_Two_boys_blowing_bubbles.jpg",
+     "file": "jacob van oost (i) - two boys blowing bubbles.jpg"
+    },
+    {
+     "title": "Head of a Boy",
+     "year": 1680,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Michaelina%20Wautier%20-%20Head%20of%20a%20Boy%202021%20CKS%2020053%200046%28082624%29.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Michaelina%20Wautier%20-%20Head%20of%20a%20Boy%202021%20CKS%2020053%200046%28082624%29.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Michaelina_Wautier_-_Head_of_a_Boy_2021_CKS_20053_0046%28082624%29.jpg",
+     "file": "michaelina wautier - head of a boy 2021 cks 20053 0046(082624).jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Wautier-evangelist.jpg?width=520"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "en:Nuisance candidate",
+   "name": "Nuisance candidate",
+   "desc": "Philippines election candidate not accepted for candidacy",
+   "extract": "In the Philippines, a nuisance candidate is an official term for an aspirant candidate for a public office whose certificate of candidacy was not accepted by the Commission on Elections (COMELEC) either motu proprio by the election body itself or upon a verified petition of an interested party.",
+   "url": "https://en.wikipedia.org/wiki/Nuisance_candidate",
+   "lang": "en",
+   "thumb": null,
+   "key": "-|Nuisance candidate"
+  },
+  {
+   "type": "story",
+   "id": "fr:G.I. Joe",
+   "name": "G.I. Joe",
+   "desc": "franchise médiatique",
+   "extract": "G.I. Joe est une série de figurines articulées en plastique créée en 1964 et produite par Hasbro sur le thème de l'armée. La ligne de jouets débuta avec G.I. Joe, puis deux ans plus tard, Hasbro inclura des membres de toutes les branches de l'armée. Le nom G.I. Joe ne désigne plus un seul personnage, mais la marque d'une ligne de jouets.\nDepuis, la gamme G.I. Joe s'est diversifiée en accueillant plusieurs licences (dont Street Fighter et Mortal Kombat), et des adaptations en comic book ont été publiées par Marvel Comics de 1982 à 1994 puis à partir de 2001 chez Devil's Due Publishing puis chez IDW Publishing.\nLes figurines G.I. Joe, à l'instar de Big Jim, leurs homologues créées par le concurrent Mattel, furent les premières figurines articulées pour garçons, on parle aujourd'hui d'action figure, par emprunt direct à l'anglais, le terme poupée ayant été banni du vocabulaire des employés d'Hasbro pour des raisons marketing — « les garçons ne jouent pas avec des poupées » —",
+   "url": "https://fr.wikipedia.org/wiki/G.I._Joe",
+   "lang": "fr",
+   "thumb": null,
+   "key": "-|G.I. Joe"
+  },
+  {
+   "type": "story",
+   "id": "en:Eggplant emoji",
+   "name": "Eggplant emoji",
+   "desc": "Emoji icon",
+   "extract": "The eggplant emoji (U+1F346 🍆 AUBERGINE), also known in English, French and its Unicode name as aubergine, is an emoji featuring a purple eggplant. Social media users have noted the emoji's phallic appearance and often use it as a euphemistic or suggestive icon during sexting conversations in order to represent a penis or vagina. It is frequently paired and often contrasted with the peach emoji (🍑), which is often used when representing the buttocks (or female genitals).",
+   "url": "https://en.wikipedia.org/wiki/Eggplant_emoji",
+   "lang": "en",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Twemoji_1f346.svg/960px-Twemoji_1f346.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Eggplant emoji"
+  }
+ ]
+}
