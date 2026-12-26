@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-26",
+ "made": "2026-12-26T09:53+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://galerieannebarrault.com/artiste/marie-losier/",
+   "url": "https://galerieannebarrault.com/artiste/marie-losier/",
+   "desc": "Galerie Anne Barrault",
+   "name": "Marie Losier",
+   "born": null,
+   "bornWord": null,
+   "ba": false,
+   "srcName": "Galerie Anne Barrault",
+   "note": "Galerie Anne Barrault",
+   "extract": "vue de l’exposition personnelle de Marie Losier, Arrière-train fantôme , galerie anne barrault, 2026\nMarie Losier Rire sous cape , 2026 sérigraphie sur tissu 70 × 135 cm\nMarie Losier Beard me , 2026 crayon et peinture sur boîte en carton, entonnoir rouge, poils et coquillage et film 16 mm « Beard Me », 2 minutes 33,5 x 50 x 6,5 cm\nvue de l’exposition Excesso Chamalo de Marie Losier, (photo Aurélien Mole)\nMarie Losier Gloopie au paradis (Ben Russell) , 2023 aquarelle et crayon sur papier aquarelle 57,5 x 82,5 cm / 90 x 64,5 cm avec cadre\nMarie Losier Elise et Leo au grand galop! , 2023 aquarelle et crayon sur papier aquarelle et collage 97 x 120 cm",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://galerieannebarrault.com/wp-content/uploads/2026/02/ML_expo_galerie-anne-barrault_2026_1_LR-2048x1365.jpeg",
+     "full": "https://galerieannebarrault.com/wp-content/uploads/2026/02/ML_expo_galerie-anne-barrault_2026_1_LR-2048x1365.jpeg",
+     "page": "https://galerieannebarrault.com/artiste/marie-losier/"
+    },
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://galerieannebarrault.com/wp-content/uploads/2018/10/ML_rire-sous-cape_2026.jpg",
+     "full": "https://galerieannebarrault.com/wp-content/uploads/2018/10/ML_rire-sous-cape_2026.jpg",
+     "page": "https://galerieannebarrault.com/artiste/marie-losier/"
+    },
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://galerieannebarrault.com/wp-content/uploads/2026/02/ML_beard-me_2026_LR-2048x1365.jpg",
+     "full": "https://galerieannebarrault.com/wp-content/uploads/2026/02/ML_beard-me_2026_LR-2048x1365.jpg",
+     "page": "https://galerieannebarrault.com/artiste/marie-losier/"
+    },
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://galerieannebarrault.com/wp-content/uploads/2018/10/049_Marie-Losier_72dpi┬®Jeanchristophe-Lett-1.jpg",
+     "full": "https://galerieannebarrault.com/wp-content/uploads/2018/10/049_Marie-Losier_72dpi┬®Jeanchristophe-Lett-1.jpg",
+     "page": "https://galerieannebarrault.com/artiste/marie-losier/"
+    },
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://galerieannebarrault.com/wp-content/uploads/2018/10/019_Marie-Losier_72dpi┬®Jeanchristophe-Lett-2048x1536.jpg",
+     "full": "https://galerieannebarrault.com/wp-content/uploads/2018/10/019_Marie-Losier_72dpi┬®Jeanchristophe-Lett-2048x1536.jpg",
+     "page": "https://galerieannebarrault.com/artiste/marie-losier/"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://galerieannebarrault.com/wp-content/uploads/2026/02/ML_expo_galerie-anne-barrault_2026_1_LR-2048x1365.jpeg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q6293326",
+   "id": "en:José María Rosa",
+   "name": "José María Rosa",
+   "desc": "Argentine historian and diplomat",
+   "birth": 1906,
+   "death": 1991,
+   "extract": "José María Rosa (August 20, 1906 – July 2, 1991), also known as Pepe Rosa, was an Argentine historian, one of the most notable of the Argentine nationalist revisionist historians.",
+   "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Rosa",
+   "lang": "en",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Pepe Rosa",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/0/04/Pepe_Rosa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/Pepe%20Rosa.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Pepe_Rosa.jpg",
+     "file": "pepe rosa.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/04/Pepe_Rosa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q821206",
+   "id": "en:Johann Hermann Carmiencke",
+   "name": "Johann Hermann Carmiencke",
+   "desc": "German painter",
+   "birth": 1810,
+   "death": 1867,
+   "extract": "Johann Hermann Carmiencke or John Hermann Carmiencke (1810 – 15 June 1867) was a German landscape painter and etcher.",
+   "url": "https://en.wikipedia.org/wiki/Johann_Hermann_Carmiencke",
+   "lang": "en",
+   "artsy": null,
+   "works": [
+    {
+     "title": "A Tree in Malcesine",
+     "year": 1846,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Carmiencke%20-%20A%20Tree%20in%20Malcesine%20-%20NMH%2020-2019%20-%20Nationalmuseum.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Carmiencke%20-%20A%20Tree%20in%20Malcesine%20-%20NMH%2020-2019%20-%20Nationalmuseum.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Hermann_Carmiencke_-_A_Tree_in_Malcesine_-_NMH_20-2019_-_Nationalmuseum.jpg",
+     "file": "hermann carmiencke - a tree in malcesine - nmh 20-2019 - nationalmuseum.jpg"
+    },
+    {
+     "title": "A view of the countryside outside Riva di Garda, with the Castello di Arco in the distance",
+     "year": 1846,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Carmiencke%20-%20A%20view%20of%20the%20countryside%20outside%20Riva%20di%20Garda%2C%20with%20the%20Castello%20di%20Arco%20in%20the%20distance%20-%20NMH%2019-2019%20-%20Nationalmuseum.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Carmiencke%20-%20A%20view%20of%20the%20countryside%20outside%20Riva%20di%20Garda%2C%20with%20the%20Castello%20di%20Arco%20in%20the%20distance%20-%20NMH%2019-2019%20-%20Nationalmuseum.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Hermann_Carmiencke_-_A_view_of_the_countryside_outside_Riva_di_Garda%2C_with_the_Castello_di_Arco_in_the_distance_-_NMH_19-2019_-_Nationalmuseum.jpg",
+     "file": "hermann carmiencke - a view of the countryside outside riva di garda, with the castello di arco in the distance - nmh 19-2019 - nationalmuseum.jpg"
+    },
+    {
+     "title": "A village in Tyrol (?)",
+     "year": 1842,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Carmiencke%20-%20A%20village%20in%20Tyrol%20%28%5E%29%20-%20NMH%2025-2019%20-%20Nationalmuseum.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Carmiencke%20-%20A%20village%20in%20Tyrol%20%28%5E%29%20-%20NMH%2025-2019%20-%20Nationalmuseum.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Hermann_Carmiencke_-_A_village_in_Tyrol_%28%5E%29_-_NMH_25-2019_-_Nationalmuseum.jpg",
+     "file": "hermann carmiencke - a village in tyrol (^) - nmh 25-2019 - nationalmuseum.jpg"
+    },
+    {
+     "title": "View of Rome",
+     "year": 1862,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Herman%20Carmiencke%20-%20View%20of%20Rome%20-%2076.123%20-%20Indianapolis%20Museum%20of%20Art.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Herman%20Carmiencke%20-%20View%20of%20Rome%20-%2076.123%20-%20Indianapolis%20Museum%20of%20Art.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Johann_Herman_Carmiencke_-_View_of_Rome_-_76.123_-_Indianapolis_Museum_of_Art.jpg",
+     "file": "johann herman carmiencke - view of rome - 76.123 - indianapolis museum of art.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Carmiencke%20-%20A%20Tree%20in%20Malcesine%20-%20NMH%2020-2019%20-%20Nationalmuseum.jpg?width=520"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "en:Ai sponge",
+   "name": "Ai sponge",
+   "desc": "2023 AI-generated livestreams",
+   "extract": "ai_sponge, also referred to as \"AI SpongeBob\", was a pair of Twitch and YouTube channels parodying the American animated series SpongeBob SquarePants. The channels, which were designed with the intention to run indefinitely as a livestream, used artificially generated movements, voices, and dialogue exchanges of characters to run, influenced partly by unrestricted recommendations from an online chat. As a result, strange dialogue, especially those referring to sexual topics, became common on the channels, warranting them to be banned on a number of occasions for violating their streaming platform's terms of service. The original channel has since been listed as \"unavailable\" on Twitch, and has been taken down on YouTube.\nWhile it was active, the channels brought into question how close AI can get to its source material before being considered copyright infringement, as well as the implications of using AI to automate entertainment, an issue which led to the 2023 SAG-AFTRA strike.",
+   "url": "https://en.wikipedia.org/wiki/Ai_sponge",
+   "lang": "en",
+   "thumb": null,
+   "key": "-|Ai sponge"
+  },
+  {
+   "type": "story",
+   "id": "fr:Manie dansante",
+   "name": "Manie dansante",
+   "desc": "phénomène d'hystérie collective au cours duquel de grands groupes de personnes dansent jusqu'à l'épuisement",
+   "extract": "La manie dansante, chorémanie, ou encore épidémie de danse de Saint-Guy, est un phénomène de psychose collective qui a principalement été observé en Allemagne et en Alsace entre le XIVe et le XVIIIe siècle. Un groupe de personnes se mettaient subitement à danser de façon incontrôlée et étrange. Ce mal affectait aussi bien des hommes, des femmes ou des enfants, qui se mettaient à danser jusqu'à s'écrouler de fatigue et continuaient à se tortiller même une fois à terre.",
+   "url": "https://fr.wikipedia.org/wiki/Manie_dansante",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dancing_manias_Europe_map_fr.svg/960px-Dancing_manias_Europe_map_fr.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Dancing mania"
+  },
+  {
+   "type": "story",
+   "id": "fr:Bdellium",
+   "name": "Bdellium",
+   "desc": "gomme-résine",
+   "extract": "Le bdellium (du grec bdellion / en hébreu bedolach) est une gomme-résine que l'on faisait venir des Indes orientales, d'Afrique et d'Arabie par les routes commerciales du Levant.\nLes botanistes ont longtemps débattu sur la nature de l'arbre qui le produit. Ces derniers sont convenus (notamment Jean-Baptiste de Lamarck) que c'est un balsamier de la famille des Térébinthacées. \nPlusieurs espèces de gommes-résines distinctes étaient commercialisées sous le nom de bdellium.\nLa première venait d'Inde et était tirée du Commiphora wightii (où le Bdellium s'appelle d'ailleurs \"Myrrhe Indienne\"). Très rare, c'était la plus recherchée et elle se présentait sous forme de fragments irréguliers, de grains arrondis rouge foncé. La cassure était vitreuse et elle se ramollissait par la chaleur. En brûlant elle dégageait une odeur agréable comparable à celle de la myrrhe. On dit aussi que son odeur est proche de celle du bois du cèdre.\nLa deuxième espèce provenait de Somalie et était tirée du Commiphora africanus (ou Balsamodendron) et Boswellia dalzielli. Elle était mélangée à de la gomme. La cassure était vitreuse et grasse, sa couleur était jaune ou rougeâtre. Elle n'avait pour ainsi dire pas d'odeur, collait sous la dent et sa saveur était fade et amère. Les femmes de Somalie l'utilisaient pour laver leurs cheveux et les hommes pour blanchir leur bouclier. Elle était aussi utilisée pour expulser du corps le ver de Guinée.\nLa troisième espèce, le Bdellium Playfairii, laissait souvent couler, lors de sa cassure, un liquide transparent. Son odeur, un peu alliacée, laissait imaginer qu'elle était mêlée avec d'autres gommes-résines provenant des Ombellifères.",
+   "url": "https://fr.wikipedia.org/wiki/Bdellium",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bdellium_resin.jpg/960px-Bdellium_resin.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Bdellium"
+  }
+ ]
+}
