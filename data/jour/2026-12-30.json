@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-30",
+ "made": "2026-12-30T10:41+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://beauxartsparis.fr/fr/Oeuvre/marie-peigne-prix-des-fondations-2026",
+   "url": "https://beauxartsparis.fr/fr/Oeuvre/marie-peigne-prix-des-fondations-2026",
+   "desc": "Bourse de dessin Hélène Diamond, Prix des Fondations 2026",
+   "name": "Marie Peigné",
+   "born": null,
+   "bornWord": null,
+   "ba": true,
+   "srcName": "Beaux-Arts de Paris",
+   "note": "Bourse de dessin Hélène Diamond, Prix des Fondations 2026",
+   "extract": "Avant d'arriver aux Beaux-Arts de Paris, de vivre à Vitry-sur-Seine, d'effectuer cet aller-retour quotidiennement, mon chemin s'arrêta à Rennes, avant à Nantes, et au début, déjà à Paris. En Bretagne, j'ai passé cinq ans à étudier l'histoire de l'art à l'université, licence durant les années COVID qui se sont terminées par l'obtention d'un master Histoire et critique des arts. Plus tôt, avant de passer un bac scientifique dans un lycée du centre-ville, avant de fréquenter mon collège de quartier, j'allais en Bretagne à chaque vacances, point d'attache où revenir dès que je le peux pour dessiner, prendre des photos.\nAvant tout cela, je naissais à Paris, dans le 18ème arrondissement, où je passais la première année de ma vie. Je me demande ce qu'il y avait encore avant, quels objets, quels sons, quelles images entouraient les personnes avant moi ? La recherche, la musique, l'édition et le dessin sont mes pistes privilégiées pour y répondre, et tenter de comprendre ce qui m'entoure.\nBefore I arrived at École des Beaux-Arts de Paris, moved to Vitry-sur-Seine and began making that daily commute, my journey took me to Rennes, then to Nantes, and initially, back in Paris. In Brittany, I spent five years studying art history at university, completing my bachelor’s degree during the COVID years, which culminated in a master’s degree in Art History and Criticism. Before that, before taking my scientific A-levels at a school in the city centre, and before attending my local secondary sc",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "Fenêtre + D, encre sur papier, 24cm x 32cm, 2025",
+     "year": null,
+     "img": "https://beauxartsparis.fr/sites/default/files/2026-07/marie-peigne.jpg",
+     "full": "https://beauxartsparis.fr/sites/default/files/2026-07/marie-peigne.jpg",
+     "page": "https://beauxartsparis.fr/fr/Oeuvre/marie-peigne-prix-des-fondations-2026"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://beauxartsparis.fr/sites/default/files/2026-07/marie-peigne.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q52156260",
+   "id": "fr:Louise Fraenkel-Hahn",
+   "name": "Louise Fraenkel-Hahn",
+   "desc": "peintre autrichienne",
+   "birth": 1878,
+   "death": 1939,
+   "extract": "Ludovica Leopoldine, dite Louise, Fraenkel née Hahn (née le 12 juillet 1878 à Hütteldorf, Vienne, et morte le 24 décembre 1939 à Paris) est une peintre autrichienne.",
+   "url": "https://fr.wikipedia.org/wiki/Louise_Fraenkel-Hahn",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Mona Lisa detail eyes",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mona_Lisa_detail_eyes.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Mona%20Lisa%20detail%20eyes.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_detail_eyes.jpg",
+     "file": "mona lisa detail eyes.jpg"
+    },
+    {
+     "title": "Louise Fraenkel-Hahn - Selbstporträt",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/Louise_Fraenkel-Hahn_-_Selbstportr%C3%A4t.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Louise%20Fraenkel-Hahn%20-%20Selbstportr%C3%A4t.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Louise_Fraenkel-Hahn_-_Selbstportr%C3%A4t.jpg",
+     "file": "louise fraenkel-hahn - selbstporträt.jpg"
+    },
+    {
+     "title": "Louise Fraenkel-Hahn - Mariahilferstraße im Festschmuck",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Louise_Fraenkel-Hahn_-_Mariahilferstra%C3%9Fe_im_Festschmuck.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Louise%20Fraenkel-Hahn%20-%20Mariahilferstra%C3%9Fe%20im%20Festschmuck.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Louise_Fraenkel-Hahn_-_Mariahilferstra%C3%9Fe_im_Festschmuck.jpg",
+     "file": "louise fraenkel-hahn - mariahilferstraße im festschmuck.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mona_Lisa_detail_eyes.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q5497590",
+   "id": "en:Frederick Crace",
+   "name": "Frederick Crace",
+   "desc": "",
+   "birth": 1779,
+   "death": 1859,
+   "extract": "Frederick Crace (3 June 1779 – 18 September 1859) was an English interior decorator who worked for George IV when Prince of Wales, for whom he created the chinoiserie interiors of the Brighton Pavilion. Crace was also a collector of maps, topographical prints, and drawings, now at the British Library.\nFrederick was the son of the prominent London decorator John C. Crace (1754–1819), who had been hired in 1788 to provide Chinese works of art for the Royal Pavilion. He was uncle to Frederick Crace Calvert\nBeside his familiar interiors at the Marine Pavilion in Brighton, Crace provided interiors at Windsor Castle and Buckingham Palace, in which he was assisted by his son, John Gregory Crace.\nFrederick married Augusta Harrop Gregory, the daughter of John Gregory, a London magistrate and treasurer of the Whig Club. In 1830, his son John Gregory became a full partner in the family business, thereafter known as Frederick Crace & Son, on inheriting property and capital from his mother, who died in 1827. Crace & Son designed the St James's Theatre, London (1835), and the younger Crace developed into a well-regarded designer of theatres on his own.\nFor Crace's collection of topographical prints and drawings, Thomas H. Shepherd was employed to paint old London buildings prior to their demolition to provide a historical record.\nHe died at his home in Hammersmith on 18 September 1859, aged 80. He was buried at West Norwood Cemetery. His extensive collection of British topography was purchased for the British Museum by his son in 1880.",
+   "url": "https://en.wikipedia.org/wiki/Frederick_Crace",
+   "lang": "en",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Frederick Crace - Design for a Painted Ceiling",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Frederick_Crace_-_Design_for_a_Painted_Ceiling_-_Google_Art_Project.jpg/960px-Frederick_Crace_-_Design_for_a_Painted_Ceiling_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://en.wikipedia.org/wiki/Special:FilePath/Frederick%20Crace%20-%20Design%20for%20a%20Painted%20Ceiling%20-%20Google%20Art%20Project.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Frederick_Crace_-_Design_for_a_Painted_Ceiling_-_Google_Art_Project.jpg",
+     "file": "frederick crace - design for a painted ceiling - google art project.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Frederick_Crace_-_Design_for_a_Painted_Ceiling_-_Google_Art_Project.jpg/960px-Frederick_Crace_-_Design_for_a_Painted_Ceiling_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "fr:Méthode du canard en plastique",
+   "name": "Méthode du canard en plastique",
+   "desc": "pratique de revue du code source",
+   "extract": "La méthode du canard en plastique, appelée également méthode du canard en caoutchouc, est une pratique de revue du code source utilisée en génie logiciel dans les phases de débogage.",
+   "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_du_canard_en_plastique",
+   "lang": "fr",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Rubber_duck_assisting_with_debugging.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "key": "-|Rubber duck debugging"
+  },
+  {
+   "type": "story",
+   "id": "fr:Oda Nobunaga",
+   "name": "Oda Nobunaga",
+   "desc": "daimyo important de la période Sengoku de l'histoire du Japon",
+   "extract": "Oda Nobunaga (織田 信長, né le 23 juin 1534 et mort le 21 juin 1582) était un daimyō important de la période Sengoku de l'histoire du Japon. Fils d'Oda Nobuhide, un seigneur de guerre mineur qui ne possédait que peu de terres dans la province d'Owari, Oda Nobunaga a passé sa vie sur les champs de bataille et a conquis une grande partie du Japon avant sa mort en 1582.\nOda est le premier des « Trois unificateurs » du Japon pendant la période Sengoku, les deux autres étant Toyotomi Hideyoshi (son neveu par alliance) et Tokugawa Ieyasu (dont le fils épousa une nièce de Nobunaga).",
+   "url": "https://fr.wikipedia.org/wiki/Oda_Nobunaga",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Odanobunaga.jpg/960px-Odanobunaga.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Oda Nobunaga"
+  },
+  {
+   "type": "story",
+   "id": "en:Ninja (Young Thug song)",
+   "name": "Ninja (Young Thug song)",
+   "desc": "2025 song by Young Thug",
+   "extract": "\"Ninja\" is a song by American rapper Young Thug, released on September 26, 2025, from his fourth studio album, UY Scuti (2025), through YSL Records, 300 Entertainment, and Atlantic Records. The track was written by Thug himself, alongside the song's producers Southside, Car!ton and PeytonTheAlien. Upon its release, the song sparked controversy for using the racial slur \"nigger\" with him saying the word 16 times in the song, particularly towards the end of the track.",
+   "url": "https://en.wikipedia.org/wiki/Ninja_(Young_Thug_song)",
+   "lang": "en",
+   "thumb": null,
+   "key": "-|Ninja (Young Thug song)"
+  }
+ ]
+}
