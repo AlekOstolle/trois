@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-31",
+ "made": "2026-12-31T10:42+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://www.peterkilchmann.com/artists/100-amol-k-patil/overview/",
+   "url": "https://www.peterkilchmann.com/artists/100-amol-k-patil/",
+   "desc": "Galerie Peter Kilchmann",
+   "name": "Amol K Patil",
+   "born": null,
+   "bornWord": null,
+   "ba": false,
+   "srcName": "Galerie Peter Kilchmann",
+   "note": "Galerie Peter Kilchmann",
+   "extract": "Grounded in personal and collective histories, Patil’s work excavates the layered experiences of labour, migration and social marginalisation, particularly as they resonate through the hierarchies of caste and class that shaped his upbringing in Mumbai’s chawl neighbourhoods. Drawing on the archival legacies of his grandfather, a Powada poet, and his father, an avant‑garde playwright, Patil treats making as a mode of counter‑memory — inviting audiences into poetic yet exacting reflections on labour, movement and visibility. His projects often operate at the intersection of memory and materiality: kinetic devices, repeated gestures, bodies in motion and architectural traces become tools to unsettle conventional narratives of urban life and human disposability.\nPatil’s work has been presented internationally in major institutional contexts. He has held exhibitions at the Hayward Gallery, London (2023), where The Politics of Skin and Movement marked his first UK institutional solo following the Durjoy Bangladesh Foundation Award at the Kochi-Muziris Biennale, and at the Berkeley Art Museum and Pacific Film Archive (BAMPFA), Berkeley (2025). Further solo presentations include De Pont Museum of Contemporary Art, Tilburg (2024), and Röda Sten Konsthall, Gothenburg (2025).\nPatil has participated in major international exhibitions and biennials including 12th SITE Santa Fe International (2025), Berlin Biennale (2025), documenta 15, Kassel (2022), and the Gwangju Biennale, Gwangju (20",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "Photo by Fransisca Angela",
+     "year": null,
+     "img": "https://static-assets.artlogic.net/w_500,h_500,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1433/usr/images/artists/group_images_override/items/d5/d57e45e11a784b3a9bc6e9248cecfe54/amol_patil_credit_fransisca-angela.jpg",
+     "full": "https://static-assets.artlogic.net/w_500,h_500,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1433/usr/images/artists/group_images_override/items/d5/d57e45e11a784b3a9bc6e9248cecfe54/amol_patil_credit_fransisca-angela.jpg",
+     "page": "https://www.peterkilchmann.com/artists/100-amol-k-patil/"
+    },
+    {
+     "title": "",
+     "cap": "Amol K Patil, Who is Invited to the City? IV, 2025",
+     "year": null,
+     "img": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/peterkilchmann/images/view/1c7a86bb67b4cf57a0931e7f87c0bee2j/galeriepeterkilchmann-amol-k-patil-who-is-invited-to-the-city-iv-2025.jpg",
+     "full": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/peterkilchmann/images/view/1c7a86bb67b4cf57a0931e7f87c0bee2j/galeriepeterkilchmann-amol-k-patil-who-is-invited-to-the-city-iv-2025.jpg",
+     "page": "https://www.peterkilchmann.com/artists/100-amol-k-patil/"
+    },
+    {
+     "title": "",
+     "cap": "Amol K Patil, Who is Invited to the City? VI, 2025",
+     "year": null,
+     "img": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/peterkilchmann/images/view/d9725bfa4177087eacca6304451f23b3j/galeriepeterkilchmann-amol-k-patil-who-is-invited-to-the-city-vi-2025.jpg",
+     "full": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/peterkilchmann/images/view/d9725bfa4177087eacca6304451f23b3j/galeriepeterkilchmann-amol-k-patil-who-is-invited-to-the-city-vi-2025.jpg",
+     "page": "https://www.peterkilchmann.com/artists/100-amol-k-patil/"
+    },
+    {
+     "title": "",
+     "cap": "Amol K Patil, The Shadow of Lustre II, 2025",
+     "year": null,
+     "img": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/peterkilchmann/images/view/1d1c6e3f90da090b4524e2222adacbefj/galeriepeterkilchmann-amol-k-patil-the-shadow-of-lustre-ii-2025.jpg",
+     "full": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/peterkilchmann/images/view/1d1c6e3f90da090b4524e2222adacbefj/galeriepeterkilchmann-amol-k-patil-the-shadow-of-lustre-ii-2025.jpg",
+     "page": "https://www.peterkilchmann.com/artists/100-amol-k-patil/"
+    },
+    {
+     "title": "",
+     "cap": "Amol K Patil, The Shadow of Lustre III, 2025",
+     "year": null,
+     "img": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/peterkilchmann/images/view/bf9813f7681e522ce22d04a9fe507c29j/galeriepeterkilchmann-amol-k-patil-the-shadow-of-lustre-iii-2025.jpg",
+     "full": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/peterkilchmann/images/view/bf9813f7681e522ce22d04a9fe507c29j/galeriepeterkilchmann-amol-k-patil-the-shadow-of-lustre-iii-2025.jpg",
+     "page": "https://www.peterkilchmann.com/artists/100-amol-k-patil/"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://static-assets.artlogic.net/w_500,h_500,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1433/usr/images/artists/group_images_override/items/d5/d57e45e11a784b3a9bc6e9248cecfe54/amol_patil_credit_fransisca-angela.jpg"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q274121",
+   "id": "fr:Anne Bonnet",
+   "name": "Anne Bonnet",
+   "desc": "peintre belge",
+   "birth": 1908,
+   "death": 1960,
+   "extract": "Anne Bonnet, née Anne Thonet le 16 mai 1908 à Bruxelles (Belgique) et morte le 14 novembre 1960 dans cette même ville est une peintre belge. Après une période de réalisme intimiste, elle s'oriente vers une abstraction géométrique, animée par des effets de textures. Elle est une des rares femmes du mouvement de la Jeune peinture belge.",
+   "url": "https://fr.wikipedia.org/wiki/Anne_Bonnet",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Mona Lisa detail eyes",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mona_Lisa_detail_eyes.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Mona%20Lisa%20detail%20eyes.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_detail_eyes.jpg",
+     "file": "mona lisa detail eyes.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mona_Lisa_detail_eyes.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q71761",
+   "id": "fr:Hans Acker",
+   "name": "Hans Acker",
+   "desc": "artiste allemand",
+   "birth": 1380,
+   "death": 1461,
+   "extract": "Hans Acker est un peintre-verrier allemand (vers 1382 - 1461 à Ulm). Il travailla notamment à la collégiale Saint-Vincent de Berne et la « cathédrale » d'Ulm. Il appartient à la famille d'artistes Acker qui eut plusieurs représentants à Ulm tels que Jacob Acker l'Ancien et Jacob Acker le Jeune. Les données biographiques exactes ne sont pas claires.\nLe style Acker va de ce que l'on nomme le Weichen Stil, représentatif de l'idéal de beauté du monde courtois du XVe siècle, au réalisme de style gothique tardif. Il prépare la génération de Hans Multscher, Lukas Moser et Konrad Witz. Il est également un des premiers promoteurs de l'école d'Ulm. Ses arrière-plans représentent des paysages et témoignent d'une grande attention aux détails (comme les fleurs, les lacs, les montagnes, les silhouettes de la ville).",
+   "url": "https://fr.wikipedia.org/wiki/Hans_Acker",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Ulm-Muenster-NeithartKapelleFenster-061209",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Ulm-Muenster-NeithartKapelleFenster-061209.jpg/960px-Ulm-Muenster-NeithartKapelleFenster-061209.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Ulm-Muenster-NeithartKapelleFenster-061209.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Ulm-Muenster-NeithartKapelleFenster-061209.jpg",
+     "file": "ulm-muenster-neithartkapellefenster-061209.jpg"
+    },
+    {
+     "title": "Ulm-Muenster-BessererKapelleFenster-BruderMord",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ulm-Muenster-BessererKapelleFenster-BruderMord.jpg/960px-Ulm-Muenster-BessererKapelleFenster-BruderMord.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Ulm-Muenster-BessererKapelleFenster-BruderMord.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Ulm-Muenster-BessererKapelleFenster-BruderMord.jpg",
+     "file": "ulm-muenster-bessererkapellefenster-brudermord.jpg"
+    },
+    {
+     "title": "Ulm-Muenster-BessererKapelleFenster-4und5",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ulm-Muenster-BessererKapelleFenster-4und5.jpg/960px-Ulm-Muenster-BessererKapelleFenster-4und5.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Ulm-Muenster-BessererKapelleFenster-4und5.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Ulm-Muenster-BessererKapelleFenster-4und5.jpg",
+     "file": "ulm-muenster-bessererkapellefenster-4und5.jpg"
+    },
+    {
+     "title": "Ulm-Muenster-BessererKapelleFenster-2und3",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ulm-Muenster-BessererKapelleFenster-2und3.jpg/960px-Ulm-Muenster-BessererKapelleFenster-2und3.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Ulm-Muenster-BessererKapelleFenster-2und3.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Ulm-Muenster-BessererKapelleFenster-2und3.jpg",
+     "file": "ulm-muenster-bessererkapellefenster-2und3.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Ulm-Muenster-NeithartKapelleFenster-061209.jpg/960px-Ulm-Muenster-NeithartKapelleFenster-061209.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "fr:Phare des îles Flannan",
+   "name": "Phare des îles Flannan",
+   "desc": "phare au nord-ouest de l'Écosse",
+   "extract": "Le phare des îles Flannan (en gaélique écossais : Na h-Eileanan Flannach) est un phare situé sur Eilean Mòr, une des îles Flannan (Hébrides extérieures), à l'ouest des Highlands en Écosse. C'est aussi le lieu d'une disparition mystérieuse, celle des trois gardiens du phare en 1900, peu de temps après leur installation.\nCe phare est géré par le Northern Lighthouse Board (NLB) à Édimbourg, l'organisation de l'aide maritime des côtes de l'Écosse.\nIl est maintenant protégé en tant que monument classé du Royaume-Uni de catégorie B.",
+   "url": "https://fr.wikipedia.org/wiki/Phare_des_%C3%AEles_Flannan",
+   "lang": "fr",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/86/St._Flannan%27s_Cell_and_Flannan_Isles_Lighthouse_-_geograph.org.uk_-_623920.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "key": "-|Flannan Isles Lighthouse"
+  },
+  {
+   "type": "story",
+   "id": "en:Hardware disease",
+   "name": "Hardware disease",
+   "desc": "Traumatically caused infection in animals, usually cattle",
+   "extract": "Hardware disease in livestock is traumatic puncture of the gastrointestinal tract with resultant spread of infection, caused by ingestion of a sharp, hard object, usually a piece of hardware (hence the name). These pieces of metal settle in the reticulum and can irritate or penetrate the lining. It is most common in dairy cattle, but is occasionally seen in beef cattle. It is very rarely reported in any other ruminants. It can be difficult to conclusively diagnose, but can be prevented by the oral administration of a magnet around the time that the animal reaches the age of one year. Depending on where the infection spreads, the medical names for it include bovine traumatic reticuloperitonitis and bovine traumatic reticulopericarditis.",
+   "url": "https://en.wikipedia.org/wiki/Hardware_disease",
+   "lang": "en",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/CowMagnet.jpg/960px-CowMagnet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Hardware disease"
+  },
+  {
+   "type": "story",
+   "id": "fr:Va te faire foutre Freddy !",
+   "name": "Va te faire foutre Freddy !",
+   "desc": "film américain de Tom Green, sorti en 2001",
+   "extract": "Va te faire foutre Freddy ou parfois Va te faire voir Freddy (Freddy Got Fingered) est un film comique américain, réalisé par Tom Green et sorti en 2001.\nCo-écrit par Tom Green, qui fait ses débuts en tant que réalisateur, et Derek Harvie, le long-métrage raconte l'histoire d'un fainéant enfantin (joué par Green) qui souhaite devenir dessinateur professionnel tout en faisant face au comportement violent de son père. Son intrigue ressemble aux luttes de Green en tant que jeune homme essayant de faire reprendre sa série télévisée, qui deviendra plus tard la série MTV The Tom Green Show.\nSorti en salles le 20 avril 2001 et distribué par la 20th Century Fox, Va te faire foutre Freddy a été largement mal reçu par la critique au moment de sa sortie, beaucoup le considérant comme l'un des pires films de tous les temps, et a été un échec commercial, ne rapportant que 14,3 millions de dollars de recettes mondiales, légèrement au-dessus de son budget de 14 millions de dollars. Il a reçu huit nominations au Razzie Awards, remportant cinq prix, ainsi qu'un prix de la Dallas-Fort Worth Film Critics Association dans la catégorie pire film. Cependant, le film a rapidement développé un culte après sa sortie en vidéo et a fait l'objet d'une réévaluation critique.",
+   "url": "https://fr.wikipedia.org/wiki/Va_te_faire_foutre_Freddy_!",
+   "lang": "fr",
+   "thumb": null,
+   "key": "-|Freddy Got Fingered"
+  }
+ ]
+}
