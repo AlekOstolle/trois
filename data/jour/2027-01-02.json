@@ -1,0 +1,169 @@
+{
+ "date": "2027-01-02",
+ "made": "2027-01-02T10:27+01:00",
+ "artists": [
+  {
+   "type": "artist",
+   "era": "contemporain",
+   "src": "c",
+   "id": "c:https://eva-vautier.com/artistes/nicolas-daubanes/",
+   "url": "https://eva-vautier.com/artistes/nicolas-daubanes",
+   "desc": "Né en 1983. Galerie Eva Vautier",
+   "name": "Nicolas Daubanes",
+   "born": 1983,
+   "bornWord": "Né",
+   "ba": false,
+   "srcName": "Galerie Eva Vautier",
+   "note": "Galerie Eva Vautier",
+   "extract": "Né en 1983, vit et travaille à Perpignan. Il dessine avec de la limaille de fer les prisons issues du panoptique de Jeremy Bentham, sur une question centrale…",
+   "lang": "fr",
+   "works": [
+    {
+     "title": "",
+     "cap": "",
+     "year": null,
+     "img": "https://app-pb.eva-vautier.com/api/files/stock_artists/faf79p68es09su1/vignette_yd53krtti0.jpg?thumb=1200x0",
+     "full": "https://app-pb.eva-vautier.com/api/files/stock_artists/faf79p68es09su1/vignette_yd53krtti0.jpg?thumb=1200x0",
+     "page": "https://eva-vautier.com/artistes/nicolas-daubanes"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://app-pb.eva-vautier.com/api/files/stock_artists/faf79p68es09su1/vignette_yd53krtti0.jpg?thumb=1200x0"
+  },
+  {
+   "type": "artist",
+   "era": "moderne",
+   "wd": "Q3263023",
+   "id": "fr:Louis Rivier",
+   "name": "Louis Rivier",
+   "desc": "peintre suisse (1885-1963)",
+   "birth": 1885,
+   "death": 1963,
+   "extract": "Louis Rivier, né à Bienne le 22 mai 1885 et mort à Lausanne le 20 janvier 1963, est un peintre, auteur de vitraux et verrier suisse.",
+   "url": "https://fr.wikipedia.org/wiki/Louis_Rivier",
+   "lang": "fr",
+   "artsy": null,
+   "works": [
+    {
+     "title": "Wilhelm Tell Denkmal Altdorf um 1900-detail 2",
+     "year": null,
+     "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/Wilhelm_Tell_Denkmal_Altdorf_um_1900-detail_2.jpeg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Wilhelm%20Tell%20Denkmal%20Altdorf%20um%201900-detail%202.jpeg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Wilhelm_Tell_Denkmal_Altdorf_um_1900-detail_2.jpeg",
+     "file": "wilhelm tell denkmal altdorf um 1900-detail 2.jpeg"
+    },
+    {
+     "title": "Les Arts label QS:Lfr,\"Les Arts\"",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lausanne%2C_Palais_de_Rumine_et_Mus%C3%A9e_cantonale_de_g%C3%A9ologie%2C_Aula_de_Rumine_bis.jpg/960px-Lausanne%2C_Palais_de_Rumine_et_Mus%C3%A9e_cantonale_de_g%C3%A9ologie%2C_Aula_de_Rumine_bis.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Lausanne%2C%20Palais%20de%20Rumine%20et%20Mus%C3%A9e%20cantonale%20de%20g%C3%A9ologie%2C%20Aula%20de%20Rumine%20bis.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Lausanne,_Palais_de_Rumine_et_Mus%C3%A9e_cantonale_de_g%C3%A9ologie,_Aula_de_Rumine_bis.jpg",
+     "file": "lausanne, palais de rumine et musée cantonale de géologie, aula de rumine bis.jpg"
+    },
+    {
+     "title": "Les Sciences label QS:Lfr,\"Les Sciences\"",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Lausanne%2C_Palais_de_Rumine_et_Mus%C3%A9e_cantonal_de_g%C3%A9ologie%2C_Aula_de_Rumine.jpg/960px-Lausanne%2C_Palais_de_Rumine_et_Mus%C3%A9e_cantonal_de_g%C3%A9ologie%2C_Aula_de_Rumine.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Lausanne%2C%20Palais%20de%20Rumine%20et%20Mus%C3%A9e%20cantonal%20de%20g%C3%A9ologie%2C%20Aula%20de%20Rumine.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Lausanne,_Palais_de_Rumine_et_Mus%C3%A9e_cantonal_de_g%C3%A9ologie,_Aula_de_Rumine.jpg",
+     "file": "lausanne, palais de rumine et musée cantonal de géologie, aula de rumine.jpg"
+    },
+    {
+     "title": "Jeune femme à la robe bleue",
+     "year": null,
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Jeune_femme_%C3%A0_la_robe_bleue.jpg/960px-Jeune_femme_%C3%A0_la_robe_bleue.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "full": "https://fr.wikipedia.org/wiki/Special:FilePath/Jeune%20femme%20%C3%A0%20la%20robe%20bleue.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Jeune_femme_%C3%A0_la_robe_bleue.jpg",
+     "file": "jeune femme à la robe bleue.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/21/Wilhelm_Tell_Denkmal_Altdorf_um_1900-detail_2.jpeg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "type": "artist",
+   "era": "ancien",
+   "wd": "Q978253",
+   "id": "fr:Horatio Greenough",
+   "name": "Horatio Greenough",
+   "desc": "artiste américain",
+   "birth": 1805,
+   "death": 1852,
+   "extract": "Horatio Greenough, né à Boston le 6 septembre 1805 et mort à Somerville le 18 décembre 1852 est un sculpteur néoclassique américain du XIXe siècle.",
+   "url": "https://fr.wikipedia.org/wiki/Horatio_Greenough",
+   "lang": "fr",
+   "artsy": "horatio-greenough",
+   "works": [
+    {
+     "title": "The Artist's Brother - Richard Greenough (?)",
+     "year": 1850,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Horatio%20Greenough%2C%20The%20Artist%27s%20Brother%20-%20Richard%20Greenough%20%28%3F%29%2C%20c.%201850%2C%20NGA%2056998.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Horatio%20Greenough%2C%20The%20Artist%27s%20Brother%20-%20Richard%20Greenough%20%28%3F%29%2C%20c.%201850%2C%20NGA%2056998.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Horatio_Greenough%2C_The_Artist%27s_Brother_-_Richard_Greenough_%28%3F%29%2C_c._1850%2C_NGA_56998.jpg",
+     "file": "horatio greenough, the artist's brother - richard greenough (?), c. 1850, nga 56998.jpg"
+    },
+    {
+     "title": "Classical Head in Profile",
+     "year": null,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Horatio%20Greenough%2C%20Classical%20Head%20in%20Profile%2C%20NGA%2056999.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Horatio%20Greenough%2C%20Classical%20Head%20in%20Profile%2C%20NGA%2056999.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Horatio_Greenough%2C_Classical_Head_in_Profile%2C_NGA_56999.jpg",
+     "file": "horatio greenough, classical head in profile, nga 56999.jpg"
+    },
+    {
+     "title": "George Washington",
+     "year": 1820,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Washington%20MET%20DP225538.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Washington%20MET%20DP225538.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:George_Washington_MET_DP225538.jpg",
+     "file": "george washington met dp225538.jpg"
+    },
+    {
+     "title": "La Rescousse",
+     "year": 1837,
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/GreenoughRescue.jpg?width=520",
+     "full": "https://commons.wikimedia.org/wiki/Special:FilePath/GreenoughRescue.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:GreenoughRescue.jpg",
+     "file": "greenoughrescue.jpg"
+    }
+   ],
+   "hasWorks": true,
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Horatio%20Greenough%2C%20The%20Artist%27s%20Brother%20-%20Richard%20Greenough%20%28%3F%29%2C%20c.%201850%2C%20NGA%2056998.jpg?width=520"
+  }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "fr:Blaxploitation",
+   "name": "Blaxploitation",
+   "desc": "genre cinématographique",
+   "extract": "La blaxploitation — ou blacksploitation — est un courant culturel et social propre au cinéma américain des années 1970 qui a revalorisé l'image des Afro-Américains en les présentant dans des rôles dignes et de premier plan et non plus seulement dans des rôles secondaires et de faire-valoir. Le mot est la contraction, sous forme de mot-valise, des mots « black » (qui signifie noir) et « exploitation ». On parle parfois de blaxplotation, autre contraction issue de « black » et de « plot » (le sujet d'un film).",
+   "url": "https://fr.wikipedia.org/wiki/Blaxploitation",
+   "lang": "fr",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/The_Cool_World_%281963_poster%29.jpg/960px-The_Cool_World_%281963_poster%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "key": "-|Blaxploitation"
+  },
+  {
+   "type": "story",
+   "id": "en:Jesus H. Christ",
+   "name": "Jesus H. Christ",
+   "desc": "Expletive interjection referencing religious figure Jesus Christ",
+   "extract": "Jesus H. Christ is an expletive interjection that refers to the Abrahamic religious figure of Jesus. It is typically uttered in anger, surprise, or frustration, although often with humorous intent.",
+   "url": "https://en.wikipedia.org/wiki/Jesus_H._Christ",
+   "lang": "en",
+   "thumb": null,
+   "key": "-|Jesus H. Christ"
+  },
+  {
+   "type": "story",
+   "id": "en:Catmando",
+   "name": "Catmando",
+   "desc": "British cat, satirical party joint leader (1995–2002)",
+   "extract": "Catmando (1995–2002; also spelled \"Cat Mandu\") was a cat named \"joint leader\" of Britain's Official Monster Raving Loony Party (OMRLP) from 1999 to 2002, along with his owner, party chairman Howling Laud Hope. He died in 2002, serving as leader until his death.",
+   "url": "https://en.wikipedia.org/wiki/Catmando",
+   "lang": "en",
+   "thumb": null,
+   "key": "-|Catmando"
+  }
+ ]
+}
